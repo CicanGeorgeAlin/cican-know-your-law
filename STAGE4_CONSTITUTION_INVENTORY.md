@@ -275,3 +275,12 @@ The hierarchy now contains **234 nodes**: 68 scoped top-level identifiers and 16
 The source text covers the definition and exclusions for Money Bills, the Ceann Comhairle's certification, and the Seanad/President/Committee of Privileges process. Those topics are noted for navigation only; no legal interpretation or status conclusion is made in this structural capture.
 
 Sources: [Official eISB Constitution HTML](https://www.irishstatutebook.ie/eli/cons/en/html), Article 22; [official English Constitution PDF, pages 66–68](https://www.irishstatutebook.ie/pdf/en.cons.pdf#page=84) and [continuation](https://www.irishstatutebook.ie/pdf/en.cons.pdf#page=86).
+
+
+## Article 23 hierarchy capture — Time for Consideration of Bills
+
+The Article 23 pass captures **sections 1–2**, with degree-numbered subparagraphs **1°–2° under each section**. Section 1 addresses the stated period for Seanad consideration and the subsequent Dáil resolution; section 2 addresses a Bill initiated in Seanad Éireann and amended by Dáil Éireann. The exact text and legal operation still require a separate verification pass.
+
+The hierarchy now contains **240 total nodes**: 68 scoped top-level identifiers and 172 nested provisions. Article 23's six new nodes remain `text_status: not_captured` and `legal_status: unverified`.
+
+Source: [Official eISB Constitution HTML](https://www.irishstatutebook.ie/eli/cons/en/html), Article 23; [official English Constitution PDF, Article 23](https://www.irishstatutebook.ie/pdf/en.cons.pdf#page=88).
