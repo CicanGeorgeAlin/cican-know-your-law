@@ -202,6 +202,6 @@ This remains a structural capture only. The new nodes retain `text_status: not_c
 
 ## Article 14 hierarchy capture — sections and subparagraphs
 
-The Article 14 structural pass adds sections **1–5** as five parent-linked nodes. It also adds the six degree-numbered subparagraphs visible under section 2 (1°–4°) and section 5 (1°–2°), using the official English eISB Constitution text. The hierarchy now contains **129 nodes**: 68 scoped top-level identifiers and 61 nested provisions.
+The Article 14 structural pass adds sections **1–5** as five parent-linked nodes. It also adds the six degree-numbered subparagraphs visible under section 2 (1°–4°) and section 5 (1°–2°), using the official English eISB Constitution text. The hierarchy now contains **130 nodes**: 68 scoped top-level identifiers and 62 nested provisions.
 
 The capture is structural only. Every new node remains `text_status: not_captured` and `legal_status: unverified`; this pass does not establish current legal effect, amendment history, or professional legal review. The separate Irish-language capture remains outstanding. [Official eISB Constitution text](https://www.irishstatutebook.ie/eli/cons/en/html).
