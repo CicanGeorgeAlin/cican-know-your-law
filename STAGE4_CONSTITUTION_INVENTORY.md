@@ -281,6 +281,6 @@ Sources: [Official eISB Constitution HTML](https://www.irishstatutebook.ie/eli/c
 
 The Article 23 pass captures **sections 1–2**, with degree-numbered subparagraphs **1°–2° under each section**. Section 1 addresses the stated period for Seanad consideration and the subsequent Dáil resolution; section 2 addresses a Bill initiated in Seanad Éireann and amended by Dáil Éireann. The exact text and legal operation still require a separate verification pass.
 
-The hierarchy now contains **240 total nodes**: 68 scoped top-level identifiers and 172 nested provisions. Article 23's six new nodes remain `text_status: not_captured` and `legal_status: unverified`.
+The hierarchy now contains **244 total nodes**: 68 scoped top-level identifiers and 176 nested provisions. Article 23's six new nodes remain `text_status: not_captured` and `legal_status: unverified`.
 
 Source: [Official eISB Constitution HTML](https://www.irishstatutebook.ie/eli/cons/en/html), Article 23; [official English Constitution PDF, Article 23](https://www.irishstatutebook.ie/pdf/en.cons.pdf#page=88).
