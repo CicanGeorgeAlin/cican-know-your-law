@@ -1,0 +1,108 @@
+# Stage 4 — Constitution corpus inventory and verification plan
+
+**Project:** CICAN KNOW YOUR LAW  
+**Jurisdiction:** Republic of Ireland  
+**Status:** IN PROGRESS — inventory framework established  
+**Started:** 21 December 2026
+
+## Source baseline
+
+Primary online source: [Constitution of Ireland — electronic Irish Statute Book](https://www.irishstatutebook.ie/eli/cons/en/html).
+
+The eISB Constitution edition currently surfaced in the source search identifies itself as the January 2020 popular edition and says its text is a copy of the text enrolled on 13 November 2019 under Article 25.5.2°, with the Transitory Provisions (Articles 34A and 51–64) omitted as required by their terms. Therefore this edition is an important official reference, but it is not by itself evidence that every transitory provision is currently operative or that no later constitutional change needs checking.
+
+The eISB explains that its Constitution page reflects the most recently printed popular edition. The printed Government Publications version remains the official version. Every record must preserve the source edition/date and must not silently call a 2020 edition a live consolidated version as at the date of this project.
+
+## Inventory scope
+
+The initial inventory must account for all of the following, rather than assuming a simple uninterrupted sequence:
+
+- Preamble.
+- Articles 1–50, including inserted lettered articles such as Article 28A and Article 42A.
+- Article 34A, which is identified in the official edition's note about omitted Transitory Provisions.
+- Transitory Articles 51–64, tracked separately from the popular-edition body text.
+- Every numbered paragraph, subparagraph, clause and schedule/appendix, if any, identified in the enrolled/official source.
+- Irish-language and English-language text as separate language versions, with the relevant constitutional language status clearly explained and not conflated.
+
+This is a scope checklist, not a declaration that all listed provisions remain in force. Repealed, spent, transitional, omitted or otherwise non-operative material must be classified only after source verification.
+
+## Preliminary article-heading index
+
+The official eISB contents page groups the main body as follows. These are navigation headings, not legal-status conclusions:
+
+| Article range | Heading |
+|---|---|
+| 1–3 | The Nation |
+| 4–11 | The State |
+| 12–14 | The President |
+| 15–27 | The National Parliament |
+| 15 | Constitution and Powers |
+| 16–17 | Dáil Éireann |
+| 18–19 | Seanad Éireann |
+| 20–27 | Legislation |
+| 28 | The Government |
+| 28A | Local Government |
+| 29 | International Relations |
+| 30 | The Attorney General |
+| 31–32 | The Council of State |
+| 33 | The Comptroller and Auditor General |
+| 34–37 | The Courts |
+| 38–39 | Trial of Offences |
+| 40–44 | Fundamental Rights |
+| 40 | Personal Rights |
+| 41 | The Family |
+| 42 | Education |
+| 42A | Children |
+| 43 | Private Property |
+| 44 | Religion |
+| 45 | Directive Principles of Social Policy |
+| 46 | Amendment of the Constitution |
+| 47 | The Referendum |
+| 48–50 | Repeal of Constitution of Saorstát Éireann and Continuance of Laws |
+
+The contents index does not enumerate every subsection. A machine-readable provision-level inventory must be generated from the source text, not inferred from these headings.
+
+## Verification workflow
+
+1. Capture the official source edition and record its publication/enrolment note.
+2. Enumerate every article identifier, including lettered and transitory articles.
+3. Enumerate every nested provision identifier exactly as printed (paragraphs, numbered clauses, roman numerals and subparagraphs).
+4. Record the exact English and Irish text as separate snapshots; preserve punctuation, numbering and typography where technically possible.
+5. Check each article against the amending Acts list and relevant referendum/amendment records.
+6. Determine whether each provision is operative, transitional/spent, repealed, amended, or unresolved. Do not infer legal status from omission in a popular edition.
+7. For each provision, attach source URLs, edition/version date, capture date, amendment event references and verification notes.
+8. Keep plain-English learning content in separate fields and mark it unpublished until legal source and status checks pass.
+9. Run schema validation and a coverage report before moving to the next batch.
+
+## Initial status vocabulary
+
+- `inventory_pending`: the identifier is in scope but its complete text/structure has not yet been captured.
+- `source_captured`: source edition and text have been captured, but legal status checks remain.
+- `text_verified`: exact text has been checked against the identified source edition.
+- `status_verified`: amendment/commencement/repeal/transitional status has been researched for the provision.
+- `learning_draft`: explanation is being prepared and is not yet approved for publication.
+- `ready_for_legal_review`: editorial/source checks are complete; qualified legal review is still outstanding.
+- `professionally_reviewed`: only where a qualified Irish legal professional's identity, qualification, scope and review date are documented.
+
+No provision is considered fully verified merely because its text was copied from a source.
+
+## Important source distinction
+
+The Citizens Information explanation of the Constitution is useful secondary context for structure (including its description of 50 articles), but it does not replace the primary constitutional text. The eISB popular edition's explicit note about omitted Articles 34A and 51–64 means our inventory must preserve a separate transitory-provisions track. If the enrolled source, later amendments or authoritative records cannot be inspected, the relevant status remains unresolved.
+
+## Stage 4 first deliverables
+
+- A complete article and nested-provision inventory with coverage counts.
+- A separate transitory-provisions register.
+- Source edition metadata and immutable source snapshots.
+- Provision-level amendment/status research log.
+- Automated checks for missing identifiers, duplicate IDs, missing text/source metadata and unsupported publication status.
+
+## Sources consulted
+
+- [eISB — Constitution of Ireland](https://www.irishstatutebook.ie/eli/cons/en/html)
+- [eISB — Constitution landing page](https://www.irishstatutebook.ie/eli/cons.html)
+- [eISB — Frequently Asked Questions](https://www.irishstatutebook.ie/eli/faq.html)
+- [Citizens Information — The Irish Constitution](https://www.citizensinformation.ie/en/government-in-ireland/irish-constitution-1/constitution-introduction/)
+
+**Caution:** This document records the source research and ingestion method. It is not itself a verified legal inventory or legal opinion.
