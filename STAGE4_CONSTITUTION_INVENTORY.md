@@ -246,3 +246,12 @@ Article 19 is a **single unnumbered paragraph** in the official English eISB Con
 The hierarchy now contains **217 nodes**: 68 scoped top-level identifiers and 149 nested provisions. The Article 19 paragraph remains `text_status: not_captured` and `legal_status: unverified`. Structural inventory only.
 
 Source: [Official eISB Constitution](https://www.irishstatutebook.ie/eli/cons/en/html), Article 19.
+
+
+## Article 20 hierarchy capture — Initiation and passage of Bills
+
+The Article 20 pass adds **sections 1–3**. Section 2 contains two degree-numbered subparagraphs, **1° and 2°**. Sections 1 and 3 are single paragraphs and have no further numbered subdivisions in the official text reviewed.
+
+The hierarchy now contains **222 nodes**: 68 scoped top-level identifiers and 154 nested provisions. The five Article 20 nodes remain `text_status: not_captured` and `legal_status: unverified`. Structural inventory only; this does not certify the current legal effect of the provisions.
+
+Sources: [Official eISB Constitution HTML](https://www.irishstatutebook.ie/eli/cons/en/html), Article 20; [official English Constitution PDF](https://www.irishstatutebook.ie/pdf/en.cons.pdf), Article 20.
