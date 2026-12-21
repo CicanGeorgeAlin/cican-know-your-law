@@ -264,3 +264,14 @@ The Article 21 pass adds **sections 1–2**. Each section contains two degree-nu
 The hierarchy now contains **226 nodes**: 68 scoped top-level identifiers and 158 nested provisions. The four Article 21 subparagraph nodes remain `text_status: not_captured` and `legal_status: unverified`.
 
 Sources: [Official eISB Constitution HTML](https://www.irishstatutebook.ie/eli/cons/en/html), Article 21; [official English Constitution PDF, pages 64–65](https://www.irishstatutebook.ie/pdf/en.cons.pdf#page=82) and [continuation](https://www.irishstatutebook.ie/pdf/en.cons.pdf#page=84).
+
+
+## Article 22 hierarchy capture — Money Bills definition and certification
+
+The Article 22 pass adds **sections 1–2**. Section 1 contains degree-numbered subparagraphs **1°–2°**. Section 2 contains degree-numbered subparagraphs **1°–6°**. The official text does not show further Roman-numbered subdivisions within these paragraphs, so none have been added.
+
+The hierarchy now contains **234 nodes**: 68 scoped top-level identifiers and 166 nested provisions. The eight Article 22 nodes remain `text_status: not_captured` and `legal_status: unverified`.
+
+The source text covers the definition and exclusions for Money Bills, the Ceann Comhairle's certification, and the Seanad/President/Committee of Privileges process. Those topics are noted for navigation only; no legal interpretation or status conclusion is made in this structural capture.
+
+Sources: [Official eISB Constitution HTML](https://www.irishstatutebook.ie/eli/cons/en/html), Article 22; [official English Constitution PDF, pages 66–68](https://www.irishstatutebook.ie/pdf/en.cons.pdf#page=84) and [continuation](https://www.irishstatutebook.ie/pdf/en.cons.pdf#page=86).
