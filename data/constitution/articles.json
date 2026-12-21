@@ -50,7 +50,8 @@
         "source_version_date": null,
         "checked_at": null,
         "amendment_notes": null,
-        "supersedes": null
+        "supersedes": null,
+        "legal_events": []
       },
       "review": {
         "editorial_status": "prototype",
@@ -105,7 +106,8 @@
         "source_version_date": null,
         "checked_at": null,
         "amendment_notes": null,
-        "supersedes": null
+        "supersedes": null,
+        "legal_events": []
       },
       "review": {
         "editorial_status": "prototype",
@@ -160,7 +162,8 @@
         "source_version_date": null,
         "checked_at": null,
         "amendment_notes": null,
-        "supersedes": null
+        "supersedes": null,
+        "legal_events": []
       },
       "review": {
         "editorial_status": "prototype",
@@ -215,7 +218,8 @@
         "source_version_date": null,
         "checked_at": null,
         "amendment_notes": null,
-        "supersedes": null
+        "supersedes": null,
+        "legal_events": []
       },
       "review": {
         "editorial_status": "prototype",
@@ -270,7 +274,8 @@
         "source_version_date": null,
         "checked_at": null,
         "amendment_notes": null,
-        "supersedes": null
+        "supersedes": null,
+        "legal_events": []
       },
       "review": {
         "editorial_status": "prototype",
@@ -325,7 +330,8 @@
         "source_version_date": null,
         "checked_at": null,
         "amendment_notes": null,
-        "supersedes": null
+        "supersedes": null,
+        "legal_events": []
       },
       "review": {
         "editorial_status": "prototype",
