@@ -1,18 +1,30 @@
 import { readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 
-const fail = [];
-const pass = [];
-const check = (condition, message) => (condition ? pass : fail).push(message);
-const readJson = async (path) => JSON.parse(await readFile(path, 'utf8'));
-const isText = value => typeof value === 'string' && value.trim().length > 0;\nconst isOfficialUrl = value => { try { const url = new URL(value); return url.protocol === 'https:' && url.hostname === 'www.irishstatutebook.ie'; } catch { return false; } };
-const isIsoDate = value => value === null || (typeof value === 'string' && /^\\d{4}-\\d{2}-\\d{2}(T.*Z)?$/.test(value) && !Number.isNaN(Date.parse(value)));
+const failures = [];
+const passes = [];
+const check = (condition, message) => (condition ? passes : failures).push(message);
+const readJson = async path => JSON.parse(await readFile(path, 'utf8'));
+const isText = value => typeof value === 'string' && value.trim().length > 0;
+const isOfficialUrl = value => {
+  try {
+    const url = new URL(value);
+    return url.protocol === 'https:' && url.hostname === 'www.irishstatutebook.ie';
+  } catch {
+    return false;
+  }
+};
+const isIsoDate = value => value === null ||
+  (typeof value === 'string' &&
+   /^[0-9]{4}-[0-9]{2}-[0-9]{2}(T.*Z)?$/.test(value) &&
+   !Number.isNaN(Date.parse(value)));
 
-let dataset, schema;
+let dataset;
+let schema;
 try {
   dataset = await readJson('data/constitution/articles.json');
   schema = await readJson('data/schema/legal-provision.schema.json');
-  pass.push('Dataset and JSON Schema parse as valid JSON');
+  passes.push('Dataset and JSON Schema parse as valid JSON');
 } catch (error) {
   console.error('FAIL: Cannot parse required JSON:', error.message);
   process.exit(1);
@@ -28,39 +40,52 @@ const ids = articles.map(record => record?.id).filter(isText);
 check(ids.length === articles.length, 'Every article has a non-empty ID');
 check(new Set(ids).size === ids.length, 'Article IDs are unique');
 
-const allowedStatuses = new Set(['needs_verification', 'in_force', 'not_yet_in_force', 'repealed', 'expired', 'prospective', 'unknown']);
+const allowedStatuses = new Set([
+  'needs_verification', 'in_force', 'not_yet_in_force',
+  'repealed', 'expired', 'prospective', 'unknown'
+]);
 const allowedDocs = new Set(['Constitution', 'Act', 'Statutory Instrument']);
+
 for (const record of articles) {
   const prefix = record?.id || '(missing ID)';
   check(record.jurisdiction === 'Republic of Ireland', prefix + ': jurisdiction is explicit');
   check(allowedDocs.has(record.document_type), prefix + ': document type is allowed');
   check(isText(record.title) && isText(record.category) && isText(record.description), prefix + ': display fields are present');
   check(record.citation && isText(record.citation.short), prefix + ': short citation is present');
-  check(record.citation && /^https:\\/\\/www\\.irishstatutebook\\.ie\\//.test(record.citation.official_url || ''), prefix + ': citation URL uses official Irish Statute Book');
+  check(record.citation && isOfficialUrl(record.citation.official_url), prefix + ': citation URL uses official Irish Statute Book');
   check(record.text && isText(record.text.verbatim) && isText(record.text.language), prefix + ': verbatim text and language are present');
-  check(record.learning && isText(record.learning.plain_english) && isText(record.learning.everyday_relevance) && isText(record.learning.limitations), prefix + ': learning explanation and limitations are present');
-  check(record.learning && Array.isArray(record.learning.examples) && Array.isArray(record.learning.quiz_ids), prefix + ': examples and quiz references are arrays');
-  check(record.topic_tags && Array.isArray(record.topic_tags) && record.topic_tags.every(isText), prefix + ': topic tags are valid');
+  check(record.learning && isText(record.learning.plain_english) &&
+    isText(record.learning.everyday_relevance) && isText(record.learning.limitations),
+    prefix + ': learning explanation and limitations are present');
+  check(record.learning && Array.isArray(record.learning.examples) &&
+    Array.isArray(record.learning.quiz_ids), prefix + ': examples and quiz references are arrays');
+  check(Array.isArray(record.topic_tags) && record.topic_tags.every(isText), prefix + ': topic tags are valid');
   check(record.legal_status && allowedStatuses.has(record.legal_status.status), prefix + ': legal status is recognised');
   for (const key of ['commencement_date', 'effective_from', 'effective_to']) {
     check(record.legal_status && isIsoDate(record.legal_status[key]), prefix + ': ' + key + ' is null or ISO date');
   }
-  check(record.version && isIsoDate(record.version.checked_at) && isIsoDate(record.version.source_version_date), prefix + ': version dates are valid or null');
-  check(record.provenance && isText(record.provenance.source_name) && /^https:\\/\\/www\\.irishstatutebook\\.ie\\//.test(record.provenance.source_url || ''), prefix + ': official source provenance is present');
-  check(record.review && typeof record.review.legal_professional_review === 'boolean', prefix + ': professional review state is explicit');
+  check(record.version && isIsoDate(record.version.checked_at) &&
+    isIsoDate(record.version.source_version_date), prefix + ': version dates are valid or null');
+  check(record.provenance && isText(record.provenance.source_name) &&
+    isOfficialUrl(record.provenance.source_url), prefix + ': official source provenance is present');
+  check(record.review && typeof record.review.legal_professional_review === 'boolean',
+    prefix + ': professional review state is explicit');
   if (record.review?.legal_professional_review === true) {
-    check(isText(record.review.reviewer) && isIsoDate(record.review.reviewed_at) && record.review.reviewed_at !== null, prefix + ': claimed professional review has reviewer and date');
+    check(isText(record.review.reviewer) && isIsoDate(record.review.reviewed_at) &&
+      record.review.reviewed_at !== null, prefix + ': claimed professional review has reviewer and date');
   }
   if (record.legal_status?.status === 'needs_verification') {
     check(record.review?.editorial_status !== 'published', prefix + ': unverified record is not marked published');
   }
-  check(record.learning?.quiz_ids?.every(isText) ?? false, prefix + ': quiz IDs are non-empty strings');
+  check(Array.isArray(record.learning?.quiz_ids) && record.learning.quiz_ids.every(isText),
+    prefix + ': quiz IDs are non-empty strings');
 }
 
 const index = await readFile('index.html', 'utf8');
 check(index.includes("fetch('./data/constitution/articles.json'"), 'Application loads the structured Constitution dataset');
 check(index.includes('loadLawData();'), 'Application invokes the dataset loader');
-check(!/l\\.(?:quote|plain|context|cat|desc)\\b/.test(index), 'Application no longer depends on legacy embedded record fields');
+check(!['l.quote', 'l.plain', 'l.context', 'l.cat', 'l.desc'].some(field => index.includes(field)),
+  'Application no longer depends on legacy embedded record fields');
 
 const quizIds = articles.flatMap(record => record.learning?.quiz_ids || []);
 if (quizIds.length) {
@@ -72,11 +97,11 @@ if (quizIds.length) {
     check(quizIds.every(id => known.has(id)), 'Every provision quiz reference resolves to a quiz question');
   }
 } else {
-  pass.push('No unresolved quiz references (quiz IDs are currently empty)');
+  passes.push('No unresolved quiz references (quiz IDs are currently empty)');
 }
 
 console.log('CICAN KNOW YOUR LAW — DATA VALIDATION');
-for (const item of pass) console.log('PASS  ' + item);
-for (const item of fail) console.error('FAIL  ' + item);
-console.log(`\\nResult: ${pass.length} passed, ${fail.length} failed, ${articles.length} records checked.`);
-if (fail.length) process.exit(1);
+for (const item of passes) console.log('PASS  ' + item);
+for (const item of failures) console.error('FAIL  ' + item);
+console.log('Result: ' + passes.length + ' passed, ' + failures.length + ' failed, ' + articles.length + ' records checked.');
+if (failures.length) process.exit(1);
