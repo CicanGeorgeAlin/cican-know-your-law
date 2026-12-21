@@ -126,3 +126,17 @@ A professionally reviewed label requires documented review by a qualified Irish 
 5. Add automated checks for unique IDs, required provenance and valid references.
 
 No bulk ingestion should begin until the schema and validation gates are tested.
+
+
+## 8. Stage 3 implementation update
+
+The first implementation slice is now committed:
+
+- `data/constitution/articles.json` contains the six existing prototype records. Their existing quotations and explanatory text were transferred without deliberate rewriting.
+- `index.html` fetches this file at `./data/constitution/articles.json`; card rendering, search, and the legal detail modal read the structured fields.
+- A load-failure state is displayed if the dataset cannot be fetched.
+- `data/schema/legal-provision.schema.json` defines required fields, allowed document types, legal-status states, and review states.
+- Each prototype record is marked `needs_verification`; retrieval/check dates and commencement/effective dates remain null until supported by source-level checks.
+- Each record links to the official eISB Constitution page. Provision-specific verification, amendments, commencement, and complete context remain outstanding.
+
+The dataset is a prototype migration, not a completed legal corpus. The next implementation slice is to add repeatable validation (including schema conformance, unique IDs, official-source URLs, and quiz/provision references), then validate the record model against an Act before bulk ingestion.
