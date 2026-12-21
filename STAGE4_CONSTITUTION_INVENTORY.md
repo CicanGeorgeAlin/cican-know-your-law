@@ -212,3 +212,10 @@ The capture is structural only. Every new node remains `text_status: not_capture
 The Article 15 pass adds all **15 section identifiers** as parent-linked nodes. It also captures degree-numbered subparagraphs that are visible in the official English eISB extracts: sections 1–6 (two or three children as shown), sections 8 and 9 (two each), and section 11(1°). Sections 7 and 10 are shown as unnumbered paragraphs in the extract; sections 12–15 are present as section identifiers in the official Constitution text. The subparagraph inventory is explicitly partial wherever the available extract does not show the complete nested text.
 
 The hierarchy now contains **163 nodes**: 68 scoped top-level identifiers and 95 nested provisions. New nodes remain `text_status: not_captured` and `legal_status: unverified`. This is not a verbatim-text capture, current-law verification, amendment audit, or legal review. [Official eISB Constitution HTML](https://www.irishstatutebook.ie/eli/cons/en/html) and [official English Constitution PDF, Article 15](https://www.irishstatutebook.ie/pdf/en.cons.pdf).
+
+
+## Article 16 hierarchy capture — Dáil Éireann
+
+The Article 16 pass adds **sections 1–7**. It also adds the degree-numbered subparagraphs visible in the official English eISB text: section 1 (1°–4°), section 2 (1°–6°), section 3 (1°–2°), and section 4 (1°–2°). Within section 1(2°), the two roman-numbered clauses **i** and **ii** are represented as a further child level rather than flattened into the parent. Sections 5–7 remain section-level nodes because the official text presents them as unnumbered paragraphs.
+
+The hierarchy now contains **186 nodes**: 68 scoped top-level identifiers and 118 nested provisions. The 23 new nodes remain `text_status: not_captured` and `legal_status: unverified`. This is a structural map only, not a verbatim-text capture, current-law verification, amendment audit, or legal review. [Official eISB Constitution HTML](https://www.irishstatutebook.ie/eli/cons/en/html) and [official English Constitution PDF](https://www.irishstatutebook.ie/pdf/en.cons.pdf).
