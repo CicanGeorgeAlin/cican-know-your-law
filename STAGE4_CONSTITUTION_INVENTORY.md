@@ -237,3 +237,12 @@ The Article 18 pass adds **sections 1–10**. The official text shows nested num
 The hierarchy now contains **216 nodes**: 68 scoped top-level identifiers and 148 nested provisions. The 26 new Article 18 nodes remain `text_status: not_captured` and `legal_status: unverified`. Structural inventory only; this does not assert current-law verification, full bilingual equivalence, or professional legal review.
 
 Sources: [Official eISB Constitution HTML](https://www.irishstatutebook.ie/eli/cons/en/html); [official English Constitution PDF](https://www.irishstatutebook.ie/pdf/en.cons.pdf); [January 2020 official popular edition, pages 54–60](https://assets.gov.ie/static/documents/bunreacht-na-heireann-eanair-2020.pdf).
+
+
+## Article 19 hierarchy capture — Seanad direct election
+
+Article 19 is a **single unnumbered paragraph** in the official English eISB Constitution text. The hierarchy records that paragraph as one child node beneath Article 19. It contains no numbered sections or subparagraphs in the source presentation, so none have been fabricated.
+
+The hierarchy now contains **217 nodes**: 68 scoped top-level identifiers and 149 nested provisions. The Article 19 paragraph remains `text_status: not_captured` and `legal_status: unverified`. Structural inventory only.
+
+Source: [Official eISB Constitution](https://www.irishstatutebook.ie/eli/cons/en/html), Article 19.
