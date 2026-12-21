@@ -255,3 +255,12 @@ The Article 20 pass adds **sections 1–3**. Section 2 contains two degree-numbe
 The hierarchy now contains **222 nodes**: 68 scoped top-level identifiers and 154 nested provisions. The five Article 20 nodes remain `text_status: not_captured` and `legal_status: unverified`. Structural inventory only; this does not certify the current legal effect of the provisions.
 
 Sources: [Official eISB Constitution HTML](https://www.irishstatutebook.ie/eli/cons/en/html), Article 20; [official English Constitution PDF](https://www.irishstatutebook.ie/pdf/en.cons.pdf), Article 20.
+
+
+## Article 21 hierarchy capture — Money Bills
+
+The Article 21 pass adds **sections 1–2**. Each section contains two degree-numbered subparagraphs, **1° and 2°**. The official text sets out the initiation and Seanad recommendation process in section 1, followed by the return period and deemed-passage rule in section 2. Those descriptions are orientation only; this structural pass does not interpret their legal operation.
+
+The hierarchy now contains **226 nodes**: 68 scoped top-level identifiers and 158 nested provisions. The four Article 21 subparagraph nodes remain `text_status: not_captured` and `legal_status: unverified`.
+
+Sources: [Official eISB Constitution HTML](https://www.irishstatutebook.ie/eli/cons/en/html), Article 21; [official English Constitution PDF, pages 64–65](https://www.irishstatutebook.ie/pdf/en.cons.pdf#page=82) and [continuation](https://www.irishstatutebook.ie/pdf/en.cons.pdf#page=84).
