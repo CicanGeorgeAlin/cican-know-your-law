@@ -180,3 +180,12 @@ The hierarchy now contains **93 nodes**: 68 scoped Preamble/article identifiers 
 Article 12 also contains lower-level numbering within several sections (including numbered subparagraphs). Those levels are not flattened into this section register; they require separate child nodes in a later extraction pass. The new records remain structural only: `text_status: not_captured` and `legal_status: unverified`. This does not establish current legal effect or amendment status, and it does not capture the Irish-language text.
 
 The validator now checks that Article 12 has exactly sections 1 through 11 and verifies the updated 93-node total. [Official eISB Constitution text](https://www.irishstatutebook.ie/eli/cons/en/html).
+
+
+## Section-level extraction pilot — Article 13 (partial source capture)
+
+The hierarchy now contains **98 nodes**: 68 scoped Preamble/article identifiers and 30 nested section nodes. This batch adds five Article 13 section identifiers (1, 2, 3, 10 and 11) that are visible in the returned official English eISB HTML extract. The extract available for this pass does not establish the status of numbering 4–9; those gaps are explicitly unresolved and are not treated as proof that the sections do not exist.
+
+Article 13 contains lower-level degree-numbered subparagraphs within its first three sections. They are not represented as section nodes and must be captured separately. The five new nodes remain structural only: `text_status: not_captured` and `legal_status: unverified`. This batch does not capture verbatim text, establish current legal effect or amendment status, or ingest the Irish-language text. [Official eISB Constitution text](https://www.irishstatutebook.ie/eli/cons/en/html).
+
+The automated validator now checks the five observed Article 13 section identifiers and the updated 98-node total. A follow-up source inspection must resolve the apparent numbering gaps before Article 13 can be considered structurally complete.
