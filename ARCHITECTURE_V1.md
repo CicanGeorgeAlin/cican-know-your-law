@@ -149,3 +149,10 @@ Each provision's `version.legal_events` array records traceable legal events wit
 Events are provision-specific. A commencement event for one section must never be treated as commencement of the entire Act. The Data Protection Act 2018 Section 1 test record demonstrates this with S.I. No. 174/2018, article 2. The record remains marked `needs_verification`; this event-history example does not certify the current revised text of the Act.
 
 The schema validates event shape. It does not independently establish legal effect: source review and legal verification remain separate publication gates.
+
+
+## Legal text snapshot and comparison layer
+
+The architecture now distinguishes legal event history from immutable text snapshots. Event history records legal effects such as commencement or amendment; snapshots preserve a specific source text as enacted, revised, consolidated or historical. Each snapshot carries a stable snapshot ID, provision ID, language, source URL, source kind, source-version date where known, capture timestamp and explicit verification status. See `data/schema/legal-text-snapshot.schema.json` and `LEGAL_VERSIONING.md`.
+
+A deterministic line-diff utility compares only two verified snapshots of the same provision and language. It reports textual additions, removals and unchanged lines while retaining both source references. It does not infer legal effect or replace the event register. Synthetic examples are used only for unit testing; no unverified historic/current wording is presented as an actual snapshot.
