@@ -96,6 +96,12 @@ Created `data/constitution/inventory.json` with **68 scoped identifiers**: the P
 
 The official eISB PDF expressly identifies Articles 34A and 51–64 as the Transitory Provisions omitted from the January 2020 popular edition. This is the controlling basis for keeping these items in a separate register: [official eISB PDF](https://www.irishstatutebook.ie/pdf/en.cons.pdf).
 
+## Provision hierarchy pilot — Articles 1–3
+
+Created `data/constitution/provision-hierarchy.json` as a first structural pilot. It contains article-level nodes for Articles 1, 2 and 3, plus separate section nodes 3.1 and 3.2. The pilot deliberately does not copy legal text or mark any text/current status verified. Each node is labelled `structure_status: source_captured`, `text_status: not_captured` and `legal_status: unverified` until a reproducible full-source capture and independent comparison step is in place.
+
+The eISB HTML source displays Article 3 as two numbered sections. This confirms why article-only records are insufficient: nested provisions need stable individual IDs and parent links. The official text also includes the bilingual/enrolled-text rules in Article 25.5; the source edition note says its Irish text has been standardised. We must therefore keep Irish and English snapshots distinct and record the precise source edition, rather than silently treating the popular edition's Irish text as an enrolled facsimile. [Official eISB Constitution](https://www.irishstatutebook.ie/eli/cons/en/html).
+
 ## Stage 4 first deliverables
 
 - A complete article and nested-provision inventory with coverage counts.
@@ -117,3 +123,12 @@ The official eISB PDF expressly identifies Articles 34A and 51–64 as the Trans
 ## Correction and precision note
 
 Article 34A is a transitory provision introduced by the Thirty-third Amendment; it is not an ordinary main-body article. It is included alongside Articles 51–64 in the transitory register. Article 64 also requires its own historical treatment: its terms provided for omission after the specified period, so the register does not assume it is operative today.
+
+
+## Current pilot coverage
+
+- Identifier register: 68 scoped entries (not yet a fully parsed text inventory).
+- Provision hierarchy pilot: 5 nodes covering Articles 1–3 and sections 3.1–3.2.
+- Full article/subsection hierarchy: not yet complete.
+- Exact bilingual text capture: not yet complete.
+- Current legal status and amendment verification: not yet complete.
