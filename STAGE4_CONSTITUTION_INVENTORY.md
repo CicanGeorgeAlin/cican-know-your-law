@@ -219,3 +219,12 @@ The hierarchy now contains **163 nodes**: 68 scoped top-level identifiers and 95
 The Article 16 pass adds **sections 1–7**. It also adds the degree-numbered subparagraphs visible in the official English eISB text: section 1 (1°–4°), section 2 (1°–6°), section 3 (1°–2°), and section 4 (1°–2°). Within section 1(2°), the two roman-numbered clauses **i** and **ii** are represented as a further child level rather than flattened into the parent. Sections 5–7 remain section-level nodes because the official text presents them as unnumbered paragraphs.
 
 The hierarchy now contains **186 nodes**: 68 scoped top-level identifiers and 118 nested provisions. The 23 new nodes remain `text_status: not_captured` and `legal_status: unverified`. This is a structural map only, not a verbatim-text capture, current-law verification, amendment audit, or legal review. [Official eISB Constitution HTML](https://www.irishstatutebook.ie/eli/cons/en/html) and [official English Constitution PDF](https://www.irishstatutebook.ie/pdf/en.cons.pdf).
+
+
+## Article 17 hierarchy capture — Public Revenue and Financial Estimates
+
+The Article 17 pass adds **sections 1–2**. Section 1 contains degree-numbered subparagraphs **1° and 2°**. Section 2 is a separate unnumbered paragraph and has not been subdivided artificially. The structure is grounded in the official English eISB Constitution HTML and PDF text.
+
+The hierarchy now contains **190 nodes**: 68 scoped top-level identifiers and 122 nested provisions. The four Article 17 nodes remain `text_status: not_captured` and `legal_status: unverified`. This is a structural inventory only; no claim is made that the provisions have been independently verified against later amendments or reviewed by an Irish legal professional.
+
+Sources: [Official eISB Constitution](https://www.irishstatutebook.ie/eli/cons/en/html); [official English Constitution PDF](https://www.irishstatutebook.ie/pdf/en.cons.pdf).
