@@ -170,7 +170,8 @@
         "source_version_date",
         "checked_at",
         "amendment_notes",
-        "supersedes"
+        "supersedes",
+        "legal_events"
       ],
       "properties": {
         "source_version_date": {
@@ -196,6 +197,62 @@
             "string",
             "null"
           ]
+        },
+        "legal_events": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "event_id",
+              "event_type",
+              "affected_provision",
+              "effective_date",
+              "instrument_citation",
+              "source_url",
+              "effect_note"
+            ],
+            "properties": {
+              "event_id": {
+                "type": "string",
+                "minLength": 1
+              },
+              "event_type": {
+                "enum": [
+                  "commencement",
+                  "amendment",
+                  "repeal",
+                  "expiry",
+                  "court_order",
+                  "correction"
+                ]
+              },
+              "affected_provision": {
+                "type": "string",
+                "minLength": 1
+              },
+              "effective_date": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "instrument_citation": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "source_url": {
+                "type": "string",
+                "format": "uri"
+              },
+              "effect_note": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false
+          }
         }
       },
       "additionalProperties": false
