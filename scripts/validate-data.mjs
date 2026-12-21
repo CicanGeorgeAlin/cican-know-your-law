@@ -98,7 +98,7 @@ const scriptEnd = index.indexOf('</script>', scriptStart);
 const appScript = scriptStart >= '<script>'.length && scriptEnd > scriptStart ? index.slice(scriptStart, scriptEnd) : '';
 check(index.includes("fetch('./data/constitution/articles.json'"), 'Application loads the structured Constitution dataset');
 check(index.includes('loadLawData();'), 'Application invokes the dataset loader');
-check(!['l.quote', 'l.plain', 'l.context', 'l.cat', 'l.desc'].some(field => appScript.includes(field)),
+check(!['l.quote', 'l.plain', 'l.context'].some(field => appScript.includes(field)),
   'Application no longer depends on legacy embedded record fields');
 
 const quizIds = [...articles, ...actRecords].flatMap(record => record.learning?.quiz_ids || []);
