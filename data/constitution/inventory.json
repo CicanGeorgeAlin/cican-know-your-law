@@ -1,0 +1,641 @@
+{
+  "dataset": "CICAN Constitution inventory register",
+  "jurisdiction": "Republic of Ireland",
+  "source_edition": {
+    "title": "Constitution of Ireland / Bunreacht na hÉireann",
+    "publisher": "electronic Irish Statute Book (eISB)",
+    "edition_date": "2020-01",
+    "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html",
+    "enrolled_text_date": "2019-11-13",
+    "note": "The January 2020 popular edition states that Articles 34A and 51–64 are omitted as transitory provisions. It is not a live guarantee of current status."
+  },
+  "coverage": {
+    "main_body_article_numbers": "1–50",
+    "inserted_main_body_articles": [
+      "28A",
+      "42A"
+    ],
+    "transitory_articles": [
+      "34A",
+      "51–64"
+    ],
+    "preamble_included": true,
+    "schedules": "No schedules are presumed; source inspection required to confirm whether any schedule or annex forms part of the relevant constitutional text."
+  },
+  "inventory_status": "initial_identifier_register_only",
+  "records": [
+    {
+      "id": "preamble",
+      "kind": "preamble",
+      "display": "Preamble",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-1",
+      "kind": "article",
+      "article_number": "1",
+      "display": "Article 1",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-2",
+      "kind": "article",
+      "article_number": "2",
+      "display": "Article 2",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-3",
+      "kind": "article",
+      "article_number": "3",
+      "display": "Article 3",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-4",
+      "kind": "article",
+      "article_number": "4",
+      "display": "Article 4",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-5",
+      "kind": "article",
+      "article_number": "5",
+      "display": "Article 5",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-6",
+      "kind": "article",
+      "article_number": "6",
+      "display": "Article 6",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-7",
+      "kind": "article",
+      "article_number": "7",
+      "display": "Article 7",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-8",
+      "kind": "article",
+      "article_number": "8",
+      "display": "Article 8",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-9",
+      "kind": "article",
+      "article_number": "9",
+      "display": "Article 9",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-10",
+      "kind": "article",
+      "article_number": "10",
+      "display": "Article 10",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-11",
+      "kind": "article",
+      "article_number": "11",
+      "display": "Article 11",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-12",
+      "kind": "article",
+      "article_number": "12",
+      "display": "Article 12",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-13",
+      "kind": "article",
+      "article_number": "13",
+      "display": "Article 13",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-14",
+      "kind": "article",
+      "article_number": "14",
+      "display": "Article 14",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-15",
+      "kind": "article",
+      "article_number": "15",
+      "display": "Article 15",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-16",
+      "kind": "article",
+      "article_number": "16",
+      "display": "Article 16",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-17",
+      "kind": "article",
+      "article_number": "17",
+      "display": "Article 17",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-18",
+      "kind": "article",
+      "article_number": "18",
+      "display": "Article 18",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-19",
+      "kind": "article",
+      "article_number": "19",
+      "display": "Article 19",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-20",
+      "kind": "article",
+      "article_number": "20",
+      "display": "Article 20",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-21",
+      "kind": "article",
+      "article_number": "21",
+      "display": "Article 21",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-22",
+      "kind": "article",
+      "article_number": "22",
+      "display": "Article 22",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-23",
+      "kind": "article",
+      "article_number": "23",
+      "display": "Article 23",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-24",
+      "kind": "article",
+      "article_number": "24",
+      "display": "Article 24",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-25",
+      "kind": "article",
+      "article_number": "25",
+      "display": "Article 25",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-26",
+      "kind": "article",
+      "article_number": "26",
+      "display": "Article 26",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-27",
+      "kind": "article",
+      "article_number": "27",
+      "display": "Article 27",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-28",
+      "kind": "article",
+      "article_number": "28",
+      "display": "Article 28",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-28A",
+      "kind": "inserted_article",
+      "article_number": "28A",
+      "display": "Article 28A",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-29",
+      "kind": "article",
+      "article_number": "29",
+      "display": "Article 29",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-30",
+      "kind": "article",
+      "article_number": "30",
+      "display": "Article 30",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-31",
+      "kind": "article",
+      "article_number": "31",
+      "display": "Article 31",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-32",
+      "kind": "article",
+      "article_number": "32",
+      "display": "Article 32",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-33",
+      "kind": "article",
+      "article_number": "33",
+      "display": "Article 33",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-34",
+      "kind": "article",
+      "article_number": "34",
+      "display": "Article 34",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-35",
+      "kind": "article",
+      "article_number": "35",
+      "display": "Article 35",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-36",
+      "kind": "article",
+      "article_number": "36",
+      "display": "Article 36",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-37",
+      "kind": "article",
+      "article_number": "37",
+      "display": "Article 37",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-38",
+      "kind": "article",
+      "article_number": "38",
+      "display": "Article 38",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-39",
+      "kind": "article",
+      "article_number": "39",
+      "display": "Article 39",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-40",
+      "kind": "article",
+      "article_number": "40",
+      "display": "Article 40",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-41",
+      "kind": "article",
+      "article_number": "41",
+      "display": "Article 41",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-42",
+      "kind": "article",
+      "article_number": "42",
+      "display": "Article 42",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-42A",
+      "kind": "inserted_article",
+      "article_number": "42A",
+      "display": "Article 42A",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-43",
+      "kind": "article",
+      "article_number": "43",
+      "display": "Article 43",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-44",
+      "kind": "article",
+      "article_number": "44",
+      "display": "Article 44",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-45",
+      "kind": "article",
+      "article_number": "45",
+      "display": "Article 45",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-46",
+      "kind": "article",
+      "article_number": "46",
+      "display": "Article 46",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-47",
+      "kind": "article",
+      "article_number": "47",
+      "display": "Article 47",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-48",
+      "kind": "article",
+      "article_number": "48",
+      "display": "Article 48",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-49",
+      "kind": "article",
+      "article_number": "49",
+      "display": "Article 49",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-50",
+      "kind": "article",
+      "article_number": "50",
+      "display": "Article 50",
+      "track": "main_text",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-34A",
+      "kind": "transitory_article",
+      "article_number": "34A",
+      "display": "Article 34A",
+      "track": "transitory_provisions",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html",
+      "note": "Transitory provision; omitted from the January 2020 popular edition under its terms. Do not treat as an ordinary main-body article."
+    },
+    {
+      "id": "article-51",
+      "kind": "transitory_article",
+      "article_number": "51",
+      "display": "Article 51",
+      "track": "transitory_provisions",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-52",
+      "kind": "transitory_article",
+      "article_number": "52",
+      "display": "Article 52",
+      "track": "transitory_provisions",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-53",
+      "kind": "transitory_article",
+      "article_number": "53",
+      "display": "Article 53",
+      "track": "transitory_provisions",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-54",
+      "kind": "transitory_article",
+      "article_number": "54",
+      "display": "Article 54",
+      "track": "transitory_provisions",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-55",
+      "kind": "transitory_article",
+      "article_number": "55",
+      "display": "Article 55",
+      "track": "transitory_provisions",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-56",
+      "kind": "transitory_article",
+      "article_number": "56",
+      "display": "Article 56",
+      "track": "transitory_provisions",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-57",
+      "kind": "transitory_article",
+      "article_number": "57",
+      "display": "Article 57",
+      "track": "transitory_provisions",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-58",
+      "kind": "transitory_article",
+      "article_number": "58",
+      "display": "Article 58",
+      "track": "transitory_provisions",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-59",
+      "kind": "transitory_article",
+      "article_number": "59",
+      "display": "Article 59",
+      "track": "transitory_provisions",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-60",
+      "kind": "transitory_article",
+      "article_number": "60",
+      "display": "Article 60",
+      "track": "transitory_provisions",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-61",
+      "kind": "transitory_article",
+      "article_number": "61",
+      "display": "Article 61",
+      "track": "transitory_provisions",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-62",
+      "kind": "transitory_article",
+      "article_number": "62",
+      "display": "Article 62",
+      "track": "transitory_provisions",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-63",
+      "kind": "transitory_article",
+      "article_number": "63",
+      "display": "Article 63",
+      "track": "transitory_provisions",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-64",
+      "kind": "transitory_article",
+      "article_number": "64",
+      "display": "Article 64",
+      "track": "transitory_provisions",
+      "inventory_status": "inventory_pending",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html",
+      "note": "Transitory provision introduced with the Thirty-third Amendment; its own terms provided for omission after the specified period. Verify its historical operation and omission date."
+    }
+  ]
+}
