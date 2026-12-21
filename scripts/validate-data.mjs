@@ -54,13 +54,14 @@ try {
 const nodes = hierarchy.nodes || [];
 const nodeIds = nodes.map(node => node.id);
 check(hierarchy.jurisdiction === 'Republic of Ireland', 'Provision hierarchy jurisdiction is explicit');
-check(hierarchy.status === 'pilot_structure_only', 'Provision hierarchy is labelled as a pilot, not a complete inventory');
-check(nodes.length === 5, 'Provision hierarchy pilot contains the five captured nodes for Articles 1–3');
+check(hierarchy.status === 'article_level_register_with_article_3_structure_pilot', 'Provision hierarchy clearly distinguishes article-level register from subsection pilot');
+check(hierarchy.counts?.scoped_article_and_preamble_identifiers === 68 && hierarchy.counts?.nested_provisions_captured === 2 && nodes.length === 70, 'Provision hierarchy contains 68 scoped identifiers plus two Article 3 section nodes');
 check(new Set(nodeIds).size === nodeIds.length, 'Provision hierarchy node IDs are unique');
-check(nodes.every(node => node.structure_status === 'source_captured' && node.text_status === 'not_captured' && node.legal_status === 'unverified'), 'Pilot nodes do not overstate text capture or legal verification');
-check(nodes.every(node => node.source_url === 'https://www.irishstatutebook.ie/eli/cons/en/html'), 'Every pilot node cites the official eISB Constitution page');
+check(nodes.every(node => node.text_status === 'not_captured' && node.legal_status === 'unverified'), 'Hierarchy nodes do not overstate text capture or legal verification');
+check(nodes.every(node => node.source_url === 'https://www.irishstatutebook.ie/eli/cons/en/html'), 'Every hierarchy node cites the official eISB Constitution page');
 check(nodes.filter(node => node.parent_id !== null).every(node => nodeIds.includes(node.parent_id)), 'Every nested provision has an existing parent node');
 check(nodes.filter(node => node.parent_id === 'article-3').map(node => node.numbering).sort().join(',') === '1,2', 'Article 3 has distinct sections 1 and 2');
+check(nodes.filter(node => node.track === 'transitory_provisions').every(node => node.level === 'transitory_article'), 'Transitory provisions remain structurally separate');
 let constitutionInventory;
 try {
   constitutionInventory = await readJson('data/constitution/inventory.json');
