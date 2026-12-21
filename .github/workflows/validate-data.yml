@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: 22
       - name: Install JSON Schema validator
-        run: npm install --no-save ajv@8
+        run: npm install --no-save ajv@8 ajv-formats
       - name: Validate legal dataset
         run: node scripts/validate-data.mjs
       - name: Test legal text version comparison
