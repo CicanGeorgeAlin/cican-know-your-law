@@ -2,7 +2,7 @@
 
 **Project:** CICAN KNOW YOUR LAW  
 **Jurisdiction:** Republic of Ireland  
-**Status:** Technical architecture foundation complete; pending founder approval  
+**Status:** LOCKED — founder approved  
 **Baseline date:** 21 December 2026
 
 ## What is implemented
@@ -17,7 +17,7 @@
 - `data/schema/legal-provision.schema.json` defines required provision fields and allowed values.
 - `scripts/validate-data.mjs` validates the Constitution and Act test records, including IDs, citations, provenance, text, legal status, review status, event history and application data-loader integration.
 - GitHub Actions runs validation on repository changes and pull requests.
-- Latest validation run: [PASS — 167 checks, 7 records](https://github.com/CicanGeorgeAlin/cican-know-your-law/actions/runs/50798469353).
+- Latest validation run for the baseline documentation commit: [PASS](https://github.com/CicanGeorgeAlin/cican-know-your-law/actions/runs/50799569836). The preceding code validation passed 167 checks across 7 records.
 
 ### 3. Legal event history
 - Each provision can record commencement, amendment, repeal, expiry, court-order and correction events.
@@ -29,10 +29,10 @@
 - `scripts/compare-legal-versions.mjs` compares two verified snapshots of the same provision and language.
 - The comparison reports textual additions, removals and unchanged lines. It explicitly does not decide legal effect or provide legal analysis.
 - `scripts/test-legal-version-diff.mjs` tests schema acceptance/rejection and comparison behaviour.
-- Latest snapshot/comparison test run: included in the successful validation workflow above.
 
 ### 5. Deployment
-- Latest GitHub Pages deployment completed successfully: [PASS](https://github.com/CicanGeorgeAlin/cican-know-your-law/actions/runs/50798466451).
+- The application deployment for the last code baseline completed successfully: [PASS](https://github.com/CicanGeorgeAlin/cican-know-your-law/actions/runs/50798466451).
+- The deployment workflow triggered by the later Stage 3 documentation-only commit was cancelled; no application code changed in that documentation commit.
 - The site remains a static GitHub Pages application.
 
 ## Current data boundary
@@ -60,6 +60,6 @@ The current datasets contain six Constitution demonstration records and one Data
 
 ## Stage 3 acceptance
 
-The automated validation workflow and GitHub Pages deployment for commit `52f1896e5af74f830948315d514ea6b52aa0f5db` both completed successfully on 21 December 2026.
+The Stage 3 architecture and validation foundation is complete. Founder approval was given on 21 December 2026. The validation workflow for the Stage 3 baseline documentation commit completed successfully.
 
-**Founder approval is still required to lock this baseline and begin Stage 4.**
+**Stage 3 is LOCKED. Stage 4 is authorised to begin.**
