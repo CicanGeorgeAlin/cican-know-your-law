@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cicangeorgealin.github.io/cican-know-your-law/data/schema/legal-text-snapshot.schema.json",
+  "title": "CICAN Legal Text Snapshot",
+  "type": "object",
+  "required": [
+    "snapshot_id",
+    "provision_id",
+    "version_label",
+    "source_kind",
+    "source_version_date",
+    "captured_at",
+    "source_url",
+    "verbatim",
+    "language",
+    "verification_status"
+  ],
+  "properties": {
+    "snapshot_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "provision_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "version_label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "source_kind": {
+      "enum": [
+        "enacted",
+        "revised",
+        "consolidated",
+        "historical"
+      ]
+    },
+    "source_version_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "captured_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "source_url": {
+      "type": "string",
+      "format": "uri"
+    },
+    "verbatim": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language": {
+      "type": "string",
+      "minLength": 1
+    },
+    "verification_status": {
+      "enum": [
+        "verified",
+        "unverified"
+      ]
+    }
+  },
+  "additionalProperties": false
+}
