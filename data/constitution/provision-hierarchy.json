@@ -1,0 +1,75 @@
+{
+  "dataset": "CICAN Constitution provision hierarchy",
+  "jurisdiction": "Republic of Ireland",
+  "source_edition": "2020-01",
+  "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html",
+  "capture_basis": "Official eISB HTML text surfaced in source retrieval on 21 December 2026. This is a structural pilot only; no legal-status or bilingual-completeness claim is made.",
+  "status": "pilot_structure_only",
+  "nodes": [
+    {
+      "id": "article-1",
+      "parent_id": null,
+      "article": "1",
+      "level": "article",
+      "numbering": null,
+      "heading": null,
+      "structure_status": "source_captured",
+      "text_status": "not_captured",
+      "legal_status": "unverified",
+      "language": "English",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-2",
+      "parent_id": null,
+      "article": "2",
+      "level": "article",
+      "numbering": null,
+      "heading": null,
+      "structure_status": "source_captured",
+      "text_status": "not_captured",
+      "legal_status": "unverified",
+      "language": "English",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-3",
+      "parent_id": null,
+      "article": "3",
+      "level": "article",
+      "numbering": null,
+      "heading": null,
+      "structure_status": "source_captured",
+      "text_status": "not_captured",
+      "legal_status": "unverified",
+      "language": "English",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-3-1",
+      "parent_id": "article-3",
+      "article": "3",
+      "level": "section",
+      "numbering": "1",
+      "heading": null,
+      "structure_status": "source_captured",
+      "text_status": "not_captured",
+      "legal_status": "unverified",
+      "language": "English",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    },
+    {
+      "id": "article-3-2",
+      "parent_id": "article-3",
+      "article": "3",
+      "level": "section",
+      "numbering": "2",
+      "heading": null,
+      "structure_status": "source_captured",
+      "text_status": "not_captured",
+      "legal_status": "unverified",
+      "language": "English",
+      "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+    }
+  ]
+}
