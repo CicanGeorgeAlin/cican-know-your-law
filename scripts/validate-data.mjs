@@ -43,6 +43,26 @@ check(snapshotSchema.$schema === 'https://json-schema.org/draft/2020-12/schema',
 check(typeof validateSnapshot === 'function', 'Legal text snapshot schema compiles');
 
 const articles = Array.isArray(dataset.articles) ? dataset.articles : [];
+let constitutionInventory;
+try {
+  constitutionInventory = await readJson('data/constitution/inventory.json');
+  passes.push('Constitution inventory register parses as valid JSON');
+} catch (error) {
+  console.error('FAIL: Cannot parse Constitution inventory register:', error.message);
+  process.exit(1);
+}
+check(constitutionInventory.jurisdiction === 'Republic of Ireland', 'Constitution inventory jurisdiction is explicit');
+check(constitutionInventory.inventory_status === 'initial_identifier_register_only', 'Constitution inventory is clearly labelled as an initial register, not verified legal content');
+check(constitutionInventory.source_edition?.edition_date === '2020-01', 'Constitution source edition date is explicit');
+const inventoryRecords = constitutionInventory.records || [];
+const inventoryIds = inventoryRecords.map(record => record.id);
+check(inventoryRecords.length === 68, 'Constitution inventory contains 68 scoped identifiers (preamble, main-body articles, inserted articles and transitory articles)');
+check(new Set(inventoryIds).size === inventoryIds.length, 'Constitution inventory identifiers are unique');
+check(inventoryRecords.some(record => record.id === 'preamble' && record.track === 'main_text'), 'Preamble is tracked separately');
+check(['article-28A', 'article-42A'].every(id => inventoryRecords.some(record => record.id === id && record.track === 'main_text')), 'Inserted main-body Articles 28A and 42A are included');
+check(['article-34A', ...Array.from({length:14}, (_,i) => 'article-' + (i+51))].every(id => inventoryRecords.some(record => record.id === id && record.track === 'transitory_provisions')), 'Article 34A and Articles 51–64 are tracked as transitory provisions');
+check(inventoryRecords.every(record => record.inventory_status === 'inventory_pending'), 'No inventory identifier is prematurely marked text- or status-verified');
+check(inventoryRecords.every(record => record.source_url === 'https://www.irishstatutebook.ie/eli/cons/en/html'), 'Every inventory identifier points to the official eISB Constitution source');
 let actDataset;
 try { actDataset = await readJson('data/legislation/acts.json'); } catch (error) { console.error('FAIL: Cannot parse Act test dataset:', error.message); process.exit(1); }
 const actRecords = Array.isArray(actDataset.sections) ? actDataset.sections : [];
