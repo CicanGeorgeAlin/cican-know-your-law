@@ -1,3 +1,4 @@
+import Ajv2020 from 'ajv/dist/2020.js';
 import { readFile } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 
@@ -34,6 +35,8 @@ check(dataset.jurisdiction === 'Republic of Ireland', 'Dataset jurisdiction is R
 check(Array.isArray(dataset.articles), 'Dataset has an articles array');
 check(schema.$schema === 'https://json-schema.org/draft/2020-12/schema', 'Schema declares JSON Schema 2020-12');
 check(schema.type === 'object' && Array.isArray(schema.required), 'Schema declares object and required fields');
+const ajv = new Ajv2020({ allErrors: true, strict: false });
+const validateRecord = ajv.compile(schema);
 
 const articles = Array.isArray(dataset.articles) ? dataset.articles : [];
 let actDataset;
@@ -54,6 +57,8 @@ const allowedDocs = new Set(['Constitution', 'Act', 'Statutory Instrument']);
 
 for (const record of [...articles, ...actRecords]) {
   const prefix = record?.id || '(missing ID)';
+  const schemaValid = validateRecord(record);
+  check(schemaValid, prefix + ': conforms to legal provision JSON Schema' + (schemaValid ? '' : ' — ' + ajv.errorsText(validateRecord.errors)));
   check(record.jurisdiction === 'Republic of Ireland', prefix + ': jurisdiction is explicit');
   check(allowedDocs.has(record.document_type), prefix + ': document type is allowed');
   check(isText(record.title) && isText(record.category) && isText(record.description), prefix + ': display fields are present');
