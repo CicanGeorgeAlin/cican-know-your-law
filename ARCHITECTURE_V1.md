@@ -1,0 +1,128 @@
+# CICAN KNOW YOUR LAW — Technical Architecture V1
+
+**Status:** Stage 3 design specification  
+**Jurisdiction:** Republic of Ireland  
+**Principle:** Evidence-first, source-traceable, version-aware legal education.
+
+## 1. Architecture decision
+
+Keep GitHub Pages as the hosting platform and use a static, browser-delivered application. Separate the user interface from the legal content dataset. Legal content must not be embedded in rendering logic.
+
+Initial structure proposed:
+
+```text
+/
+  index.html
+  README.md
+  DESIGN_BASELINE_V2.md
+  STAGE2_BASELINE.md
+  ARCHITECTURE_V1.md
+  /data
+    /constitution
+      articles.json
+    /legislation
+      acts.json
+      instruments.json
+  /assets
+```
+
+The existing single-file prototype remains the presentation layer during this stage. A later implementation can load validated JSON datasets without changing the locked visual baseline.
+
+## 2. Legal provision record
+
+Every learning item must have a stable archive identifier and explicit provenance. Proposed record:
+
+```json
+{
+  "id": "IE-CONST-1937-ART-040-001",
+  "jurisdiction": "IE",
+  "document_type": "constitution",
+  "title": "Equality before the law",
+  "citation": {
+    "short": "Constitution of Ireland, Article 40.1",
+    "official_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+  },
+  "text": {
+    "verbatim": "Exact text copied from the cited official source.",
+    "language": "en"
+  },
+  "legal_status": {
+    "status": "needs_verification",
+    "commencement_date": null,
+    "effective_from": null,
+    "effective_to": null
+  },
+  "version": {
+    "source_version_date": null,
+    "checked_at": null,
+    "amendment_notes": [],
+    "supersedes": null
+  },
+  "learning": {
+    "plain_english": "",
+    "everyday_relevance": "",
+    "examples": [],
+    "limitations": [],
+    "quiz_ids": []
+  },
+  "review": {
+    "editorial_status": "draft",
+    "legal_professional_review": "not_reviewed",
+    "reviewer": null,
+    "reviewed_at": null
+  },
+  "provenance": {
+    "source_name": "Irish Statute Book",
+    "source_type": "official_primary",
+    "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html",
+    "retrieved_at": null,
+    "verification_notes": ""
+  }
+}
+```
+
+This is a schema example only. Placeholder text is not publishable legal content.
+
+## 3. Required data rules
+
+- Stable IDs must not depend on display titles.
+- Verbatim text must be stored separately from summaries and examples.
+- Every legal statement must identify its jurisdiction and source.
+- Never silently overwrite a previous text version; preserve version history.
+- Record commencement and effective dates only when supported by official evidence.
+- Distinguish enacted, commenced, amended, repealed, expired, prospective and unverified status where evidence supports those labels.
+- Do not infer that an amendment is in force merely because an amending Act exists.
+- Record unknown values as null or an explicit unknown status, never invent a date.
+- Every record must carry a last-checked timestamp and a review status.
+- Legal-professional review must be separately recorded and never implied by editorial checking.
+- Explanations must be labelled educational and must not be presented as the official text.
+
+## 4. Quiz record
+
+Quizzes should reference provision IDs rather than duplicate legal text. Each question needs a stable ID, question, answer options, correct option identifier, explanation, difficulty and linked provision IDs. Questions must be checked against the exact legal version they teach.
+
+## 5. Search and indexing
+
+Search should index approved display title, short citation, topic tags, plain-English explanation and verified legal text. Search results must resolve to a stable provision ID. Future full-corpus search should support exact citation, title, phrase, topic and common-language queries. Search must not return draft or withdrawn content as current law without an explicit status label.
+
+## 6. Publication gates
+
+A record cannot be marked publishable until:
+1. An official source is recorded.
+2. The exact quotation is checked against that source.
+3. Citation and provision identity are checked.
+4. Amendment and commencement status are checked or clearly marked unresolved.
+5. The explanatory text is reviewed for fidelity and clearly separated from law.
+6. The review state is honestly displayed.
+
+A professionally reviewed label requires documented review by a qualified Irish legal professional.
+
+## 7. Next implementation sequence
+
+1. Validate this record model against the Constitution and an Act.
+2. Define machine-checkable JSON validation rules.
+3. Extract the current six constitutional cards into data records without changing their wording.
+4. Connect the existing card renderer and search to the dataset.
+5. Add automated checks for unique IDs, required provenance and valid references.
+
+No bulk ingestion should begin until the schema and validation gates are tested.
