@@ -14,8 +14,8 @@ const base = {
   source_kind: "historical", source_version_date: null,
   captured_at: "2026-12-21T12:00:00Z"
 };
-const before = { ...base, snapshot_id: "snapshot-old", version_label: "Earlier text", verbatim: "A person may apply.\\nThe court shall decide." };
-const after = { ...base, snapshot_id: "snapshot-new", version_label: "Later text", verbatim: "A person may apply.\\nThe court may decide." };
+const before = { ...base, snapshot_id: "snapshot-old", version_label: "Earlier text", verbatim: "A person may apply.\nThe court shall decide." };
+const after = { ...base, snapshot_id: "snapshot-new", version_label: "Later text", verbatim: "A person may apply.\nThe court may decide." };
 
 assert(validateSnapshot(before), "synthetic earlier snapshot conforms to schema");
 assert(validateSnapshot(after), "synthetic later snapshot conforms to schema");
