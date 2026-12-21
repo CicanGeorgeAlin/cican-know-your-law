@@ -54,8 +54,8 @@ try {
 const nodes = hierarchy.nodes || [];
 const nodeIds = nodes.map(node => node.id);
 check(hierarchy.jurisdiction === 'Republic of Ireland', 'Provision hierarchy jurisdiction is explicit');
-check(hierarchy.status === 'article_level_register_with_sections_pilot_articles_3_6_8_9_10_12_13_14', 'Provision hierarchy clearly distinguishes article-level register from subsection pilot');
-check(hierarchy.counts?.scoped_article_and_preamble_identifiers === 68 && hierarchy.counts?.nested_provisions_captured === 62 && nodes.length === 130, 'Provision hierarchy contains 68 scoped identifiers plus sixty-two nested provisions');
+check(hierarchy.status === 'article_level_register_with_sections_pilot_articles_3_6_8_9_10_12_13_14_15', 'Provision hierarchy clearly distinguishes article-level register from subsection pilot');
+check(hierarchy.counts?.scoped_article_and_preamble_identifiers === 68 && hierarchy.counts?.nested_provisions_captured === 95 && nodes.length === 163, 'Provision hierarchy contains 68 scoped identifiers plus ninety-five nested provisions');
 check(new Set(nodeIds).size === nodeIds.length, 'Provision hierarchy node IDs are unique');
 check(nodes.every(node => node.text_status === 'not_captured' && node.legal_status === 'unverified'), 'Hierarchy nodes do not overstate text capture or legal verification');
 check(nodes.every(node => node.source_url === 'https://www.irishstatutebook.ie/eli/cons/en/html'), 'Every hierarchy node cites the official eISB Constitution page');
@@ -68,6 +68,12 @@ check(nodes.filter(node => node.parent_id === 'article-10').map(node => node.num
 check(nodes.filter(node => node.parent_id === 'article-12').map(node => node.numbering).sort((a,b) => Number(a)-Number(b)).join(',') === '1,2,3,4,5,6,7,8,9,10,11', 'Article 12 has distinct sections 1 through 11');
 check(nodes.filter(node => node.parent_id === 'article-13').map(node => node.numbering).sort((a,b) => Number(a)-Number(b)).join(',') === '1,2,3,4,5,6,7,8,9,10,11', 'Article 13 has distinct sections 1 through 11');
 check(nodes.filter(node => node.parent_id === 'article-14').map(node => node.numbering).sort().join(',') === '1,2,3,4,5', 'Article 14 has distinct sections 1 through 5');
+check(nodes.filter(node => node.parent_id === 'article-15').map(node => node.numbering).sort((a,b) => Number(a)-Number(b)).join(',') === '1,2,3,4,5,6,7,8,9,10,11,12,13,14,15', 'Article 15 has distinct sections 1 through 15');
+for (const [section, expected] of Object.entries({ '1':'1°,2°,3°', '2':'1°,2°', '3':'1°,2°', '4':'1°,2°', '5':'1°,2°', '6':'1°,2°', '8':'1°,2°', '9':'1°,2°', '11':'1°' })) {
+  const actual = nodes.filter(node => node.parent_id === `article-15-${section}`).map(node => node.numbering).sort().join(',');
+  check(actual === expected, `Article 15 section ${section} has the observed degree-numbered subparagraphs`);
+}
+
 for (const [section, expected] of Object.entries({ '2':'1°,2°,3°,4°', '5':'1°,2°' })) {
   const actual = nodes.filter(node => node.parent_id === `article-14-${section}`).map(node => node.numbering).sort().join(',');
   check(actual === expected, `Article 14 section ${section} has the expected degree-numbered subparagraphs`);
