@@ -1,0 +1,272 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://cicangeorgealin.github.io/cican-know-your-law/data/schema/legal-provision.schema.json",
+  "title": "CICAN Legal Provision Record",
+  "type": "object",
+  "required": [
+    "id",
+    "jurisdiction",
+    "document_type",
+    "title",
+    "citation",
+    "category",
+    "topic_tags",
+    "description",
+    "text",
+    "learning",
+    "legal_status",
+    "version",
+    "review",
+    "provenance"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "jurisdiction": {
+      "const": "Republic of Ireland"
+    },
+    "document_type": {
+      "enum": [
+        "Constitution",
+        "Act",
+        "Statutory Instrument"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "citation": {
+      "type": "object",
+      "required": [
+        "short",
+        "official_url"
+      ],
+      "properties": {
+        "short": {
+          "type": "string",
+          "minLength": 1
+        },
+        "official_url": {
+          "type": "string",
+          "format": "uri"
+        }
+      },
+      "additionalProperties": false
+    },
+    "category": {
+      "type": "string",
+      "minLength": 1
+    },
+    "topic_tags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1
+    },
+    "text": {
+      "type": "object",
+      "required": [
+        "verbatim",
+        "language"
+      ],
+      "properties": {
+        "verbatim": {
+          "type": "string",
+          "minLength": 1
+        },
+        "language": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "learning": {
+      "type": "object",
+      "required": [
+        "plain_english",
+        "everyday_relevance",
+        "examples",
+        "limitations",
+        "quiz_ids"
+      ],
+      "properties": {
+        "plain_english": {
+          "type": "string"
+        },
+        "everyday_relevance": {
+          "type": "string"
+        },
+        "examples": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "limitations": {
+          "type": "string"
+        },
+        "quiz_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "legal_status": {
+      "type": "object",
+      "required": [
+        "status",
+        "commencement_date",
+        "effective_from",
+        "effective_to"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "needs_verification",
+            "in_force",
+            "not_yet_in_force",
+            "repealed",
+            "expired",
+            "prospective",
+            "unknown"
+          ]
+        },
+        "commencement_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "effective_from": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "effective_to": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "version": {
+      "type": "object",
+      "required": [
+        "source_version_date",
+        "checked_at",
+        "amendment_notes",
+        "supersedes"
+      ],
+      "properties": {
+        "source_version_date": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "checked_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "amendment_notes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "supersedes": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "review": {
+      "type": "object",
+      "required": [
+        "editorial_status",
+        "legal_professional_review",
+        "reviewer",
+        "reviewed_at"
+      ],
+      "properties": {
+        "editorial_status": {
+          "enum": [
+            "prototype",
+            "editorially_checked",
+            "ready_for_legal_review",
+            "published"
+          ]
+        },
+        "legal_professional_review": {
+          "type": "boolean"
+        },
+        "reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewed_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "object",
+      "required": [
+        "source_name",
+        "source_type",
+        "source_url",
+        "retrieved_at",
+        "verification_notes"
+      ],
+      "properties": {
+        "source_name": {
+          "type": "string"
+        },
+        "source_type": {
+          "type": "string"
+        },
+        "source_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "retrieved_at": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verification_notes": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": true
+}
