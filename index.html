@@ -20,6 +20,50 @@ footer{padding:25px 0 40px;color:#8b879e;font-size:12px}.foot{display:flex;justi
 .toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);background:#17152b;color:white;border-radius:30px;padding:12px 18px;font-size:13px;font-weight:850;opacity:0;pointer-events:none;transition:.25s;z-index:80}.toast.show{opacity:1;transform:translate(-50%,0)}
 @media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero-art{min-height:280px}.daily{grid-template-columns:1fr}.cards{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:76px;left:0;right:0;background:#17152b;padding:12px 20px 20px;flex-direction:column}.navlinks.open{display:flex}.navlinks button{text-align:left}.menu{display:block}}
 @media(max-width:560px){.shell{padding:0 17px}.nav{height:67px}.brand{font-size:14px}.xp{font-size:10px;padding:8px 10px}.hero{padding:44px 0 40px}.hero h1{letter-spacing:-3px;font-size:52px}.hero p{font-size:15px}.hero-art{min-height:245px}.orbit{width:225px;height:225px}.bigbook{width:165px;height:190px;padding:16px}.bigbook strong{font-size:21px}.bigbook .emoji{font-size:42px}.float{font-size:12px;padding:10px}.f1{right:-2px}.f2{left:-2px}.section-head h2{font-size:25px}.cards{grid-template-columns:1fr}.lawcard{min-height:200px}.stats{gap:9px}.stat{padding:15px}.toolbar{flex-direction:column}.filter{padding:13px}.answers{grid-template-columns:1fr}.trust{align-items:flex-start;flex-direction:column}.foot{flex-direction:column}}
+
+/* DESIGN V2 — visual polish and accessible interaction states */
+:root{--ink:#19162f;--muted:#706d85;--paper:#f8f7fc;--purple:#7050ed;--pink:#ff5ca8;--orange:#ff9d45;--lime:#d2f879;--cyan:#62e5df;--line:#e7e3f1;--shadow:0 20px 60px #24184a1c}
+body{letter-spacing:-.08px}
+.top{box-shadow:0 8px 28px #08051a25}
+.logo{border-radius:14px;box-shadow:0 7px 25px #ff5ca866, inset 0 1px 0 #ffffff66}
+.hero{background:radial-gradient(ellipse at 82% 18%,#413078 0%,transparent 36%),linear-gradient(125deg,#17152b 0%,#21183e 58%,#17152b 100%)}
+.hero h1{max-width:720px;text-wrap:balance}
+.hero p{font-size:clamp(15px,1.5vw,18px)}
+.eyebrow{backdrop-filter:blur(8px)}
+.btn{min-height:48px}
+.btn:focus-visible,.navlinks button:focus-visible,.menu:focus-visible,.chip:focus-visible,.filter:focus-visible,.open:focus-visible,.answer:focus-visible,.close:focus-visible,.source:focus-visible,.search input:focus-visible{outline:3px solid #ff9e43;outline-offset:3px}
+.challenge{background:radial-gradient(circle at 90% 15%,#ffffff26,transparent 30%),linear-gradient(125deg,#6848e8,#9a55e7 65%,#b65bdc)}
+.stat{transition:transform .18s ease,box-shadow .18s ease}
+.stat:hover{transform:translateY(-3px);box-shadow:0 14px 30px #251d4818}
+.lawcard{isolation:isolate;min-height:238px}
+.lawcard:before{content:"";position:absolute;inset:0 0 auto;height:5px;background:linear-gradient(90deg,var(--purple),var(--pink));z-index:-1}
+.lawcard:nth-child(3n+2):before{background:linear-gradient(90deg,var(--orange),#ffd36b)}
+.lawcard:nth-child(3n):before{background:linear-gradient(90deg,#25c8c0,#9cdb67)}
+.cardemoji{box-shadow:inset 0 0 0 1px #17152b08}
+.cardref{background:#f5f3fa;padding:7px 9px;border-radius:8px}
+.lawcard h3{line-height:1.2}
+.lawcard p{max-width:34ch}
+.open{transition:background .16s ease,transform .16s ease}
+.open:hover{background:#e5dfff;transform:translateY(-1px)}
+.chip{transition:background .16s ease,border-color .16s ease,color .16s ease}
+.chip:hover{border-color:#b9aaf8;color:#5a3ad6}
+.quizbox{background:linear-gradient(145deg,#fff 0%,#fbfaff 100%)}
+.quizbox h3{line-height:1.35;max-width:760px}
+.answer{min-height:54px;transition:border-color .15s ease,background .15s ease,transform .15s ease}
+.answer:hover:not(:disabled){transform:translateY(-1px)}
+.feedback{border:1px solid #e6e0fb}
+.trust{background:radial-gradient(circle at 90% 10%,#7655f633,transparent 32%),#17152b}
+.modal{padding:clamp(12px,3vw,28px)}
+.modalbox{border:1px solid #ffffffa6;box-shadow:0 35px 100px #09061566}
+.modalbox h2{line-height:1.15}
+.lawquote{font-size:clamp(16px,2vw,18px);background:linear-gradient(120deg,#f5f2ff,#fbfaff);border-left-width:5px}
+.source{transition:transform .16s ease,background .16s ease}
+.source:hover{background:#30275a;transform:translateY(-1px)}
+.toast{box-shadow:0 12px 35px #0003}
+@media(max-width:850px){.hero-grid{gap:14px}.hero-art{min-height:270px}.daily{gap:14px}}
+@media(max-width:560px){.hero h1{font-size:clamp(45px,12vw,56px);line-height:1;letter-spacing:-2.8px}.hero{padding-top:40px}.hero-art{min-height:235px}.lawcard{min-height:205px}.section-head{align-items:flex-start}.modalbox{padding:20px;border-radius:21px}.modalbox h2{font-size:25px}.lawquote{padding:15px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
 </style>
 </head>
 <body>
