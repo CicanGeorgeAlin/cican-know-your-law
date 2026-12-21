@@ -140,3 +140,12 @@ The first implementation slice is now committed:
 - Each record links to the official eISB Constitution page. Provision-specific verification, amendments, commencement, and complete context remain outstanding.
 
 The dataset is a prototype migration, not a completed legal corpus. The next implementation slice is to add repeatable validation (including schema conformance, unique IDs, official-source URLs, and quiz/provision references), then validate the record model against an Act before bulk ingestion.
+
+
+## Legal event history extension
+
+Each provision's `version.legal_events` array records traceable legal events without overwriting the text record. Supported event types are commencement, amendment, repeal, expiry, court order and correction. Each event identifies the affected provision, effective date (or null where unknown), instrument citation, official source URL and a concise effect note.
+
+Events are provision-specific. A commencement event for one section must never be treated as commencement of the entire Act. The Data Protection Act 2018 Section 1 test record demonstrates this with S.I. No. 174/2018, article 2. The record remains marked `needs_verification`; this event-history example does not certify the current revised text of the Act.
+
+The schema validates event shape. It does not independently establish legal effect: source review and legal verification remain separate publication gates.
