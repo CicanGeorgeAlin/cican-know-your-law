@@ -189,3 +189,12 @@ The hierarchy now contains **98 nodes**: 68 scoped Preamble/article identifiers 
 Article 13 contains lower-level degree-numbered subparagraphs within its first three sections. They are not represented as section nodes and must be captured separately. The five new nodes remain structural only: `text_status: not_captured` and `legal_status: unverified`. This batch does not capture verbatim text, establish current legal effect or amendment status, or ingest the Irish-language text. [Official eISB Constitution text](https://www.irishstatutebook.ie/eli/cons/en/html).
 
 The automated validator now checks the five observed Article 13 section identifiers and the updated 98-node total. A follow-up source inspection must resolve the apparent numbering gaps before Article 13 can be considered structurally complete.
+
+
+## Article 13 hierarchy completion — sections and visible subparagraphs
+
+A fresh inspection of the official eISB English HTML resolves the earlier apparent gap: Article 13 contains sections **1–11**. The previous five-section capture was incomplete because the earlier extract was truncated, not because sections 4–9 were absent. The hierarchy has been corrected by adding sections 4–9.
+
+This pass also adds the degree-numbered subparagraphs visibly nested under sections 1, 2, 3, 5, 7 and 8: fifteen child nodes in total. The resulting hierarchy contains **119 nodes**: 68 scoped top-level identifiers and 51 nested provisions (sections and subparagraphs). The validator checks the complete section sequence and the captured subparagraph numbering.
+
+This remains a structural capture only. The new nodes retain `text_status: not_captured` and `legal_status: unverified`; exact text, amendment/current-status verification and Irish-language capture remain outstanding. The eISB text also shows sections 9–11 as distinct provisions, including sections 10 and 11 which were not in the earlier extract. [Official eISB Constitution text](https://www.irishstatutebook.ie/eli/cons/en/html).
