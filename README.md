@@ -17,6 +17,13 @@ The first GitHub Pages interface is a vibrant, responsive learning app featuring
 
 The current cards are a small interface demonstration, not a complete or legally reviewed database. The Constitution quotations are linked to the official eISB source. Explanations are educational summaries, not legal advice. Before expanding the catalogue, each provision must be checked for current text, amendments, commencement, relevant qualifications and source provenance. Qualified Irish legal review is required before material is represented as professionally reviewed.
 
+## Data architecture (Stage 3 in progress)
+
+- The six prototype Constitution cards now live in `data/constitution/articles.json` rather than inside the page script.
+- `index.html` loads the dataset at runtime and uses its structured fields for search and card details.
+- `data/schema/legal-provision.schema.json` defines the record structure and legal-status/review fields.
+- All six sample records remain marked `needs_verification`; no professional legal review is claimed.
+
 ## Official primary source
 
 - [Constitution of Ireland — electronic Irish Statute Book](https://www.irishstatutebook.ie/eli/cons/en/html)
