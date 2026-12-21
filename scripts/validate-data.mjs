@@ -5,7 +5,7 @@ const fail = [];
 const pass = [];
 const check = (condition, message) => (condition ? pass : fail).push(message);
 const readJson = async (path) => JSON.parse(await readFile(path, 'utf8'));
-const isText = value => typeof value === 'string' && value.trim().length > 0;
+const isText = value => typeof value === 'string' && value.trim().length > 0;\nconst isOfficialUrl = value => { try { const url = new URL(value); return url.protocol === 'https:' && url.hostname === 'www.irishstatutebook.ie'; } catch { return false; } };
 const isIsoDate = value => value === null || (typeof value === 'string' && /^\\d{4}-\\d{2}-\\d{2}(T.*Z)?$/.test(value) && !Number.isNaN(Date.parse(value)));
 
 let dataset, schema;
