@@ -54,8 +54,8 @@ try {
 const nodes = hierarchy.nodes || [];
 const nodeIds = nodes.map(node => node.id);
 check(hierarchy.jurisdiction === 'Republic of Ireland', 'Provision hierarchy jurisdiction is explicit');
-check(hierarchy.status === 'article_level_register_with_sections_pilot_articles_3_6_8_9_10', 'Provision hierarchy clearly distinguishes article-level register from subsection pilot');
-check(hierarchy.counts?.scoped_article_and_preamble_identifiers === 68 && hierarchy.counts?.nested_provisions_captured === 14 && nodes.length === 82, 'Provision hierarchy contains 68 scoped identifiers plus fourteen nested sections');
+check(hierarchy.status === 'article_level_register_with_sections_pilot_articles_3_6_8_9_10_12', 'Provision hierarchy clearly distinguishes article-level register from subsection pilot');
+check(hierarchy.counts?.scoped_article_and_preamble_identifiers === 68 && hierarchy.counts?.nested_provisions_captured === 25 && nodes.length === 93, 'Provision hierarchy contains 68 scoped identifiers plus twenty-five nested sections');
 check(new Set(nodeIds).size === nodeIds.length, 'Provision hierarchy node IDs are unique');
 check(nodes.every(node => node.text_status === 'not_captured' && node.legal_status === 'unverified'), 'Hierarchy nodes do not overstate text capture or legal verification');
 check(nodes.every(node => node.source_url === 'https://www.irishstatutebook.ie/eli/cons/en/html'), 'Every hierarchy node cites the official eISB Constitution page');
@@ -65,6 +65,7 @@ check(nodes.filter(node => node.parent_id === 'article-6').map(node => node.numb
 check(nodes.filter(node => node.parent_id === 'article-8').map(node => node.numbering).sort().join(',') === '1,2,3', 'Article 8 has distinct sections 1, 2 and 3');
 check(nodes.filter(node => node.parent_id === 'article-9').map(node => node.numbering).sort().join(',') === '1,2,3', 'Article 9 has distinct sections 1, 2 and 3');
 check(nodes.filter(node => node.parent_id === 'article-10').map(node => node.numbering).sort().join(',') === '1,2,3,4', 'Article 10 has distinct sections 1, 2, 3 and 4');
+check(nodes.filter(node => node.parent_id === 'article-12').map(node => node.numbering).sort((a,b) => Number(a)-Number(b)).join(',') === '1,2,3,4,5,6,7,8,9,10,11', 'Article 12 has distinct sections 1 through 11');
 check(nodes.filter(node => node.track === 'transitory_provisions').every(node => node.level === 'transitory_article'), 'Transitory provisions remain structurally separate');
 let constitutionInventory;
 try {
