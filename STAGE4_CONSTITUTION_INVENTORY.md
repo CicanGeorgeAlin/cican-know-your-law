@@ -159,3 +159,15 @@ The hierarchy now contains **75 nodes**: the 68 scoped Preamble/article identifi
 These structures are visible in the official English eISB HTML text. Each section has its own stable ID and parent article. The records still have `text_status: not_captured` and `legal_status: unverified`; this milestone captures hierarchy only, not the verbatim provision text or its legal effect. The Irish-language text must be captured separately in a subsequent bilingual source-capture stage.
 
 The validator now checks the exact seven section identifiers by parent and numbering, as well as total counts, uniqueness, parent existence and transitory separation. [Official eISB Constitution text](https://www.irishstatutebook.ie/eli/cons/en/html).
+
+
+## Section-level extraction pilot — Articles 9 and 10
+
+The hierarchy has been extended to **82 nodes**: 68 scoped Preamble/article identifiers and 14 nested section nodes. The new source-captured structural nodes are:
+
+- Article 9: sections 1, 2 and 3.
+- Article 10: sections 1, 2, 3 and 4.
+
+The section numbering is visible in the official English eISB Constitution text. The new nodes are linked to their parent articles and source page. As with the earlier pilot, this is a structural capture only: exact text remains `not_captured`, current legal status remains `unverified`, and the Irish-language text has not yet been separately ingested. Article 9 contains further numbered subparagraphs within sections 1 and 2; those deeper levels are deliberately not represented as section nodes in this batch. The next pass must model each numbering level distinctly rather than flattening it.
+
+The automated validator now checks the expected Article 9 and Article 10 section numbering and the updated 82-node total. [Official eISB Constitution text](https://www.irishstatutebook.ie/eli/cons/en/html).
