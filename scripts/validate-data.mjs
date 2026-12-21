@@ -54,8 +54,8 @@ try {
 const nodes = hierarchy.nodes || [];
 const nodeIds = nodes.map(node => node.id);
 check(hierarchy.jurisdiction === 'Republic of Ireland', 'Provision hierarchy jurisdiction is explicit');
-check(hierarchy.status === 'article_level_register_with_sections_pilot_articles_3_6_8_9_10_12_13_14_15_16_17_18_19_20_21', 'Provision hierarchy clearly distinguishes article-level register from subsection pilot');
-check(hierarchy.counts?.scoped_article_and_preamble_identifiers === 68 && hierarchy.counts?.nested_provisions_captured === 158 && nodes.length === 226, 'Provision hierarchy contains 68 scoped identifiers plus one hundred and eighteen nested provisions');
+check(hierarchy.status === 'article_level_register_with_sections_pilot_articles_3_6_8_9_10_12_13_14_15_16_17_18_19_20_21_22', 'Provision hierarchy clearly distinguishes article-level register from subsection pilot');
+check(hierarchy.counts?.scoped_article_and_preamble_identifiers === 68 && hierarchy.counts?.nested_provisions_captured === 166 && nodes.length === 234, 'Provision hierarchy contains 68 scoped identifiers plus one hundred and sixty-six nested provisions');
 check(new Set(nodeIds).size === nodeIds.length, 'Provision hierarchy node IDs are unique');
 check(nodes.every(node => node.text_status === 'not_captured' && node.legal_status === 'unverified'), 'Hierarchy nodes do not overstate text capture or legal verification');
 check(nodes.every(node => node.source_url === 'https://www.irishstatutebook.ie/eli/cons/en/html'), 'Every hierarchy node cites the official eISB Constitution page');
