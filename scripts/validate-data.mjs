@@ -36,6 +36,12 @@ check(schema.$schema === 'https://json-schema.org/draft/2020-12/schema', 'Schema
 check(schema.type === 'object' && Array.isArray(schema.required), 'Schema declares object and required fields');
 
 const articles = Array.isArray(dataset.articles) ? dataset.articles : [];
+let actDataset;
+try { actDataset = await readJson('data/legislation/acts.json'); } catch (error) { console.error('FAIL: Cannot parse Act test dataset:', error.message); process.exit(1); }
+const actRecords = Array.isArray(actDataset.sections) ? actDataset.sections : [];
+check(actDataset.jurisdiction === 'Republic of Ireland', 'Act test dataset jurisdiction is Republic of Ireland');
+check(actRecords.length > 0, 'Act test dataset contains at least one section record');
+check(actRecords.every(record => record.document_type === 'Act'), 'Act test dataset records are typed as Acts');
 const ids = articles.map(record => record?.id).filter(isText);
 check(ids.length === articles.length, 'Every article has a non-empty ID');
 check(new Set(ids).size === ids.length, 'Article IDs are unique');
@@ -46,7 +52,7 @@ const allowedStatuses = new Set([
 ]);
 const allowedDocs = new Set(['Constitution', 'Act', 'Statutory Instrument']);
 
-for (const record of articles) {
+for (const record of [...articles, ...actRecords]) {
   const prefix = record?.id || '(missing ID)';
   check(record.jurisdiction === 'Republic of Ireland', prefix + ': jurisdiction is explicit');
   check(allowedDocs.has(record.document_type), prefix + ': document type is allowed');
@@ -90,7 +96,7 @@ check(index.includes('loadLawData();'), 'Application invokes the dataset loader'
 check(!['l.quote', 'l.plain', 'l.context', 'l.cat', 'l.desc'].some(field => appScript.includes(field)),
   'Application no longer depends on legacy embedded record fields');
 
-const quizIds = articles.flatMap(record => record.learning?.quiz_ids || []);
+const quizIds = [...articles, ...actRecords].flatMap(record => record.learning?.quiz_ids || []);
 if (quizIds.length) {
   const quizPath = 'data/quizzes/questions.json';
   check(existsSync(quizPath), 'Quiz registry exists when provision records reference quizzes');
@@ -106,5 +112,5 @@ if (quizIds.length) {
 console.log('CICAN KNOW YOUR LAW — DATA VALIDATION');
 for (const item of passes) console.log('PASS  ' + item);
 for (const item of failures) console.error('FAIL  ' + item);
-console.log('Result: ' + passes.length + ' passed, ' + failures.length + ' failed, ' + articles.length + ' records checked.');
+console.log('Result: ' + passes.length + ' passed, ' + failures.length + ' failed, ' + (articles.length + actRecords.length) + ' records checked.');
 if (failures.length) process.exit(1);
