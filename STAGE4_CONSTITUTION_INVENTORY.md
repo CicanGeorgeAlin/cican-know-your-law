@@ -90,6 +90,12 @@ No provision is considered fully verified merely because its text was copied fro
 
 The Citizens Information explanation of the Constitution is useful secondary context for structure (including its description of 50 articles), but it does not replace the primary constitutional text. The eISB popular edition's explicit note about omitted Articles 34A and 51–64 means our inventory must preserve a separate transitory-provisions track. If the enrolled source, later amendments or authoritative records cannot be inspected, the relevant status remains unresolved.
 
+## Machine-readable identifier register — first milestone
+
+Created `data/constitution/inventory.json` with **68 scoped identifiers**: the Preamble; Articles 1–50; inserted main-body Articles 28A and 42A; and transitory Articles 34A and 51–64. The register keeps Article 34A on the transitory track, not in the ordinary main-body sequence. All entries remain `inventory_pending`; this is an identifier scaffold, not a verified text inventory. The initial register is checked by `scripts/validate-data.mjs` for expected count, unique IDs, correct track assignment, source URL and non-premature verification status.
+
+The official eISB PDF expressly identifies Articles 34A and 51–64 as the Transitory Provisions omitted from the January 2020 popular edition. This is the controlling basis for keeping these items in a separate register: [official eISB PDF](https://www.irishstatutebook.ie/pdf/en.cons.pdf).
+
 ## Stage 4 first deliverables
 
 - A complete article and nested-provision inventory with coverage counts.
@@ -106,3 +112,8 @@ The Citizens Information explanation of the Constitution is useful secondary con
 - [Citizens Information — The Irish Constitution](https://www.citizensinformation.ie/en/government-in-ireland/irish-constitution-1/constitution-introduction/)
 
 **Caution:** This document records the source research and ingestion method. It is not itself a verified legal inventory or legal opinion.
+
+
+## Correction and precision note
+
+Article 34A is a transitory provision introduced by the Thirty-third Amendment; it is not an ordinary main-body article. It is included alongside Articles 51–64 in the transitory register. Article 64 also requires its own historical treatment: its terms provided for omission after the specified period, so the register does not assume it is operative today.
