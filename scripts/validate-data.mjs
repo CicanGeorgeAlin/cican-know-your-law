@@ -43,6 +43,24 @@ check(snapshotSchema.$schema === 'https://json-schema.org/draft/2020-12/schema',
 check(typeof validateSnapshot === 'function', 'Legal text snapshot schema compiles');
 
 const articles = Array.isArray(dataset.articles) ? dataset.articles : [];
+let hierarchy;
+try {
+  hierarchy = await readJson('data/constitution/provision-hierarchy.json');
+  passes.push('Constitution provision hierarchy pilot parses as valid JSON');
+} catch (error) {
+  console.error('FAIL: Cannot parse Constitution provision hierarchy:', error.message);
+  process.exit(1);
+}
+const nodes = hierarchy.nodes || [];
+const nodeIds = nodes.map(node => node.id);
+check(hierarchy.jurisdiction === 'Republic of Ireland', 'Provision hierarchy jurisdiction is explicit');
+check(hierarchy.status === 'pilot_structure_only', 'Provision hierarchy is labelled as a pilot, not a complete inventory');
+check(nodes.length === 5, 'Provision hierarchy pilot contains the five captured nodes for Articles 1–3');
+check(new Set(nodeIds).size === nodeIds.length, 'Provision hierarchy node IDs are unique');
+check(nodes.every(node => node.structure_status === 'source_captured' && node.text_status === 'not_captured' && node.legal_status === 'unverified'), 'Pilot nodes do not overstate text capture or legal verification');
+check(nodes.every(node => node.source_url === 'https://www.irishstatutebook.ie/eli/cons/en/html'), 'Every pilot node cites the official eISB Constitution page');
+check(nodes.filter(node => node.parent_id !== null).every(node => nodeIds.includes(node.parent_id)), 'Every nested provision has an existing parent node');
+check(nodes.filter(node => node.parent_id === 'article-3').map(node => node.numbering).sort().join(',') === '1,2', 'Article 3 has distinct sections 1 and 2');
 let constitutionInventory;
 try {
   constitutionInventory = await readJson('data/constitution/inventory.json');
