@@ -37,6 +37,10 @@ check(schema.$schema === 'https://json-schema.org/draft/2020-12/schema', 'Schema
 check(schema.type === 'object' && Array.isArray(schema.required), 'Schema declares object and required fields');
 const ajv = new Ajv2020({ allErrors: true, strict: false });
 const validateRecord = ajv.compile(schema);
+const snapshotSchema = await readJson('data/schema/legal-text-snapshot.schema.json');
+const validateSnapshot = ajv.compile(snapshotSchema);
+check(snapshotSchema.$schema === 'https://json-schema.org/draft/2020-12/schema', 'Legal text snapshot schema declares JSON Schema 2020-12');
+check(typeof validateSnapshot === 'function', 'Legal text snapshot schema compiles');
 
 const articles = Array.isArray(dataset.articles) ? dataset.articles : [];
 let actDataset;
@@ -77,6 +81,15 @@ for (const record of [...articles, ...actRecords]) {
   }
   check(record.version && isIsoDate(record.version.checked_at) &&
     isIsoDate(record.version.source_version_date), prefix + ': version dates are valid or null');
+  const events = record.version?.legal_events || [];
+  check(Array.isArray(events), prefix + ': legal event history is an array');
+  check(new Set(events.map(event => event.event_id)).size === events.length, prefix + ': legal event IDs are unique within the provision');
+  for (const event of events) {
+    check(isText(event.affected_provision) && isText(event.effect_note), prefix + ': legal event identifies its affected provision and effect');
+    check(isIsoDate(event.effective_date), prefix + ': legal event effective date is null or ISO');
+    check(event.instrument_citation === null || isText(event.instrument_citation), prefix + ': legal event instrument citation is explicit or null');
+    check(isOfficialUrl(event.source_url), prefix + ': legal event source uses the official Irish Statute Book');
+  }
   check(record.provenance && isText(record.provenance.source_name) &&
     isOfficialUrl(record.provenance.source_url), prefix + ': official source provenance is present');
   check(record.review && typeof record.review.legal_professional_review === 'boolean',
