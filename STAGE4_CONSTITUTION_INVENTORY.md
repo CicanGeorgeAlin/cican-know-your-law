@@ -146,3 +146,16 @@ The hierarchy dataset has now been expanded from the five-node pilot to **70 nod
 This is an article-level register, not a complete subsection-level parse. The official eISB contents page provides the article navigation structure and its edition note identifies the transitory provisions omitted from the January 2020 popular edition. The English HTML displays Article 3 as two numbered sections. See [official eISB Constitution](https://www.irishstatutebook.ie/eli/cons/en/html).
 
 **Current coverage:** 68 scoped top-level identifiers + 2 captured nested nodes = 70 hierarchy nodes. The next extraction batches must enumerate the nested structures for the remaining articles and capture Irish and English text as separate source records. No legal-status claim is made by this hierarchy file.
+
+
+## Section-level extraction pilot — Articles 3, 6 and 8
+
+The hierarchy now contains **75 nodes**: the 68 scoped Preamble/article identifiers plus seven separately identified numbered sections:
+
+- Article 3: sections 1 and 2.
+- Article 6: sections 1 and 2.
+- Article 8: sections 1, 2 and 3.
+
+These structures are visible in the official English eISB HTML text. Each section has its own stable ID and parent article. The records still have `text_status: not_captured` and `legal_status: unverified`; this milestone captures hierarchy only, not the verbatim provision text or its legal effect. The Irish-language text must be captured separately in a subsequent bilingual source-capture stage.
+
+The validator now checks the exact seven section identifiers by parent and numbering, as well as total counts, uniqueness, parent existence and transitory separation. [Official eISB Constitution text](https://www.irishstatutebook.ie/eli/cons/en/html).
