@@ -228,3 +228,12 @@ The Article 17 pass adds **sections 1–2**. Section 1 contains degree-numbered 
 The hierarchy now contains **190 nodes**: 68 scoped top-level identifiers and 122 nested provisions. The four Article 17 nodes remain `text_status: not_captured` and `legal_status: unverified`. This is a structural inventory only; no claim is made that the provisions have been independently verified against later amendments or reviewed by an Irish legal professional.
 
 Sources: [Official eISB Constitution](https://www.irishstatutebook.ie/eli/cons/en/html); [official English Constitution PDF](https://www.irishstatutebook.ie/pdf/en.cons.pdf).
+
+
+## Article 18 hierarchy capture — Seanad Éireann
+
+The Article 18 pass adds **sections 1–10**. The official text shows nested numbering under section 4 (1°–3°; Roman clauses i–iii under 1° and i–ii under 2°), section 7 (1°–2°; Roman clauses i–v under 1°), and section 10 (1°). Sections 1–3, 5–6, 8–9 remain section-level paragraphs in this structural pass. The section 10 capture is limited to 1° because that is the numbered paragraph visible in the official excerpt reviewed; no additional child numbering is assumed.
+
+The hierarchy now contains **216 nodes**: 68 scoped top-level identifiers and 148 nested provisions. The 26 new Article 18 nodes remain `text_status: not_captured` and `legal_status: unverified`. Structural inventory only; this does not assert current-law verification, full bilingual equivalence, or professional legal review.
+
+Sources: [Official eISB Constitution HTML](https://www.irishstatutebook.ie/eli/cons/en/html); [official English Constitution PDF](https://www.irishstatutebook.ie/pdf/en.cons.pdf); [January 2020 official popular edition, pages 54–60](https://assets.gov.ie/static/documents/bunreacht-na-heireann-eanair-2020.pdf).
