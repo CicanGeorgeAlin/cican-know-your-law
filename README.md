@@ -17,12 +17,15 @@ The first GitHub Pages interface is a vibrant, responsive learning app featuring
 
 The current cards are a small interface demonstration, not a complete or legally reviewed database. The Constitution quotations are linked to the official eISB source. Explanations are educational summaries, not legal advice. Before expanding the catalogue, each provision must be checked for current text, amendments, commencement, relevant qualifications and source provenance. Qualified Irish legal review is required before material is represented as professionally reviewed.
 
-## Data architecture (Stage 3 in progress)
+## Data architecture (Stage 3 baseline prepared)
 
-- The six prototype Constitution cards now live in `data/constitution/articles.json` rather than inside the page script.
+- The six prototype Constitution cards are stored in `data/constitution/articles.json`.
 - `index.html` loads the dataset at runtime and uses its structured fields for search and card details.
-- `data/schema/legal-provision.schema.json` defines the record structure and legal-status/review fields.
-- All six sample records remain marked `needs_verification`; no professional legal review is claimed.
+- JSON Schemas define legal-provision and legal-text-snapshot records.
+- Automated validation checks data structure, provenance, legal status and review flags.
+- Provision-level legal event history and verified text snapshot comparison are defined.
+- The Act test record and Constitution examples remain unverified; this is not a complete legal corpus.
+- See [Stage 3 technical architecture baseline](STAGE3_BASELINE.md) and [Architecture V1](ARCHITECTURE_V1.md).
 
 ## Official primary source
 
