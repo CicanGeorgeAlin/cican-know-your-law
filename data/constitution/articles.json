@@ -1,0 +1,345 @@
+{
+  "dataset_version": "1.0.0",
+  "jurisdiction": "Republic of Ireland",
+  "document_type": "Constitution",
+  "source_register": {
+    "source_name": "Irish Statute Book — Constitution of Ireland",
+    "source_type": "official_primary_source",
+    "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html",
+    "retrieved_at": null,
+    "verification_note": "The existing prototype quotations and explanations have been moved without rewriting. Individual provision wording, current status, amendment history and commencement/operative position have not yet been independently re-verified for this dataset."
+  },
+  "publication_note": "Prototype learning content only. Every record is marked needs_verification and must pass source-level legal verification before being presented as verified current law.",
+  "articles": [
+    {
+      "id": "40.1",
+      "jurisdiction": "Republic of Ireland",
+      "document_type": "Constitution",
+      "title": "Equality before the law",
+      "citation": {
+        "short": "Article 40.1",
+        "official_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+      },
+      "category": "Constitution",
+      "topic_tags": [
+        "equality",
+        "citizenship",
+        "constitutional rights"
+      ],
+      "emoji": "⚖️",
+      "color": 0,
+      "description": "A constitutional starting point for understanding equality.",
+      "text": {
+        "verbatim": "All citizens shall, as human persons, be held equal before the law.\n\nThis shall not be held to mean that the State shall not in its enactments have due regard to differences of capacity, physical and moral, and of social function.",
+        "language": "English"
+      },
+      "learning": {
+        "plain_english": "Article 40.1 sets out a constitutional principle of equality before the law for citizens. The second sentence is part of the same provision and matters: the text recognises that legislation may take account of relevant differences.",
+        "everyday_relevance": "This is a constitutional provision, not a promise that every person must be treated identically in every situation. Its meaning and application depend on constitutional interpretation and the relevant legal context.",
+        "examples": [],
+        "limitations": "This card does not provide a complete account of constitutional equality jurisprudence.",
+        "quiz_ids": []
+      },
+      "legal_status": {
+        "status": "needs_verification",
+        "commencement_date": null,
+        "effective_from": null,
+        "effective_to": null
+      },
+      "version": {
+        "source_version_date": null,
+        "checked_at": null,
+        "amendment_notes": null,
+        "supersedes": null
+      },
+      "review": {
+        "editorial_status": "prototype",
+        "legal_professional_review": false,
+        "reviewer": null,
+        "reviewed_at": null
+      },
+      "provenance": {
+        "source_name": "Irish Statute Book — Constitution of Ireland",
+        "source_type": "official_primary_source",
+        "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html",
+        "retrieved_at": null,
+        "verification_notes": "Verbatim wording and current legal status require direct provision-level verification."
+      }
+    },
+    {
+      "id": "40.5",
+      "jurisdiction": "Republic of Ireland",
+      "document_type": "Constitution",
+      "title": "The home is protected",
+      "citation": {
+        "short": "Article 40.5",
+        "official_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+      },
+      "category": "Rights",
+      "topic_tags": [
+        "dwelling",
+        "privacy",
+        "constitutional rights"
+      ],
+      "emoji": "🏠",
+      "color": 1,
+      "description": "A constitutional provision about the inviolability of a citizen’s dwelling.",
+      "text": {
+        "verbatim": "The dwelling of every citizen is inviolable and shall not be forcibly entered save in accordance with law.",
+        "language": "English"
+      },
+      "learning": {
+        "plain_english": "Article 40.5 protects the dwelling of every citizen against forcible entry except in accordance with law.",
+        "everyday_relevance": "The words “save in accordance with law” are essential. This card does not explain every lawful power, exception or court interpretation. The full legal context must be checked before applying it to a real situation.",
+        "examples": [],
+        "limitations": "This is not a complete explanation of statutory entry powers, exceptions or case law.",
+        "quiz_ids": []
+      },
+      "legal_status": {
+        "status": "needs_verification",
+        "commencement_date": null,
+        "effective_from": null,
+        "effective_to": null
+      },
+      "version": {
+        "source_version_date": null,
+        "checked_at": null,
+        "amendment_notes": null,
+        "supersedes": null
+      },
+      "review": {
+        "editorial_status": "prototype",
+        "legal_professional_review": false,
+        "reviewer": null,
+        "reviewed_at": null
+      },
+      "provenance": {
+        "source_name": "Irish Statute Book — Constitution of Ireland",
+        "source_type": "official_primary_source",
+        "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html",
+        "retrieved_at": null,
+        "verification_notes": "Verbatim wording and current legal status require direct provision-level verification."
+      }
+    },
+    {
+      "id": "40.4.1°",
+      "jurisdiction": "Republic of Ireland",
+      "document_type": "Constitution",
+      "title": "Personal liberty",
+      "citation": {
+        "short": "Article 40.4.1°",
+        "official_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+      },
+      "category": "Rights",
+      "topic_tags": [
+        "liberty",
+        "detention",
+        "constitutional rights"
+      ],
+      "emoji": "🗝️",
+      "color": 2,
+      "description": "The Constitution addresses when a citizen may be deprived of personal liberty.",
+      "text": {
+        "verbatim": "No citizen shall be deprived of his personal liberty save in accordance with law.",
+        "language": "English"
+      },
+      "learning": {
+        "plain_english": "Article 40.4.1° states a constitutional protection relating to personal liberty.",
+        "everyday_relevance": "Other parts of Article 40.4 and legislation govern important procedures and remedies. This short quotation is not a complete guide to arrest, detention or court applications.",
+        "examples": [],
+        "limitations": "This is not a complete guide to arrest, detention or constitutional remedies.",
+        "quiz_ids": []
+      },
+      "legal_status": {
+        "status": "needs_verification",
+        "commencement_date": null,
+        "effective_from": null,
+        "effective_to": null
+      },
+      "version": {
+        "source_version_date": null,
+        "checked_at": null,
+        "amendment_notes": null,
+        "supersedes": null
+      },
+      "review": {
+        "editorial_status": "prototype",
+        "legal_professional_review": false,
+        "reviewer": null,
+        "reviewed_at": null
+      },
+      "provenance": {
+        "source_name": "Irish Statute Book — Constitution of Ireland",
+        "source_type": "official_primary_source",
+        "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html",
+        "retrieved_at": null,
+        "verification_notes": "Verbatim wording and current legal status require direct provision-level verification."
+      }
+    },
+    {
+      "id": "15.5.2°",
+      "jurisdiction": "Republic of Ireland",
+      "document_type": "Constitution",
+      "title": "The death penalty",
+      "citation": {
+        "short": "Article 15.5.2°",
+        "official_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+      },
+      "category": "Justice",
+      "topic_tags": [
+        "Oireachtas",
+        "capital punishment",
+        "constitutional limits"
+      ],
+      "emoji": "🏛️",
+      "color": 3,
+      "description": "A constitutional restriction on legislation providing for capital punishment.",
+      "text": {
+        "verbatim": "The Oireachtas shall not enact any law providing for the imposition of the death penalty.",
+        "language": "English"
+      },
+      "learning": {
+        "plain_english": "Article 15.5.2° prohibits the Oireachtas from enacting a law that provides for the imposition of the death penalty.",
+        "everyday_relevance": "Read this alongside the surrounding provisions of Article 15.5. This is a constitutional rule about the legislative power of the Oireachtas.",
+        "examples": [],
+        "limitations": "This card addresses the quoted constitutional rule, not the full history or surrounding provisions.",
+        "quiz_ids": []
+      },
+      "legal_status": {
+        "status": "needs_verification",
+        "commencement_date": null,
+        "effective_from": null,
+        "effective_to": null
+      },
+      "version": {
+        "source_version_date": null,
+        "checked_at": null,
+        "amendment_notes": null,
+        "supersedes": null
+      },
+      "review": {
+        "editorial_status": "prototype",
+        "legal_professional_review": false,
+        "reviewer": null,
+        "reviewed_at": null
+      },
+      "provenance": {
+        "source_name": "Irish Statute Book — Constitution of Ireland",
+        "source_type": "official_primary_source",
+        "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html",
+        "retrieved_at": null,
+        "verification_notes": "Verbatim wording and current legal status require direct provision-level verification."
+      }
+    },
+    {
+      "id": "8.1–8.2",
+      "jurisdiction": "Republic of Ireland",
+      "document_type": "Constitution",
+      "title": "Ireland’s official languages",
+      "citation": {
+        "short": "Articles 8.1–8.2",
+        "official_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+      },
+      "category": "Everyday",
+      "topic_tags": [
+        "Irish language",
+        "English language",
+        "official languages"
+      ],
+      "emoji": "🗣️",
+      "color": 4,
+      "description": "The Constitution identifies the national and second official languages.",
+      "text": {
+        "verbatim": "The Irish language as the national language is the first official language.\n\nThe English language is recognised as a second official language.",
+        "language": "English"
+      },
+      "learning": {
+        "plain_english": "Article 8 identifies Irish as the national language and first official language, and English as a second official language.",
+        "everyday_relevance": "Article 8 also contains a further provision about the use of either language for official purposes. The complete article should be read for the full position.",
+        "examples": [],
+        "limitations": "The quotation contains paragraphs 8.1 and 8.2 only; paragraph 8.3 is not reproduced here.",
+        "quiz_ids": []
+      },
+      "legal_status": {
+        "status": "needs_verification",
+        "commencement_date": null,
+        "effective_from": null,
+        "effective_to": null
+      },
+      "version": {
+        "source_version_date": null,
+        "checked_at": null,
+        "amendment_notes": null,
+        "supersedes": null
+      },
+      "review": {
+        "editorial_status": "prototype",
+        "legal_professional_review": false,
+        "reviewer": null,
+        "reviewed_at": null
+      },
+      "provenance": {
+        "source_name": "Irish Statute Book — Constitution of Ireland",
+        "source_type": "official_primary_source",
+        "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html",
+        "retrieved_at": null,
+        "verification_notes": "Verbatim wording and current legal status require direct provision-level verification."
+      }
+    },
+    {
+      "id": "6.1",
+      "jurisdiction": "Republic of Ireland",
+      "document_type": "Constitution",
+      "title": "Where government power comes from",
+      "citation": {
+        "short": "Article 6.1",
+        "official_url": "https://www.irishstatutebook.ie/eli/cons/en/html"
+      },
+      "category": "Constitution",
+      "topic_tags": [
+        "sovereignty",
+        "people",
+        "organs of State"
+      ],
+      "emoji": "🗳️",
+      "color": 5,
+      "description": "A constitutional statement about the source of the powers of government.",
+      "text": {
+        "verbatim": "All powers of government, legislative, executive and judicial, derive, under God, from the people, whose right it is to designate the rulers of the State and, in final appeal, to decide all questions of national policy, according to the requirements of the common good.",
+        "language": "English"
+      },
+      "learning": {
+        "plain_english": "Article 6.1 states that the powers of government derive from the people and describes the people’s role in choosing the State’s rulers and deciding national policy.",
+        "everyday_relevance": "Article 6.2 explains that these powers are exercised only by or on the authority of the organs of State established by the Constitution.",
+        "examples": [],
+        "limitations": "This is a summary of Article 6.1; Article 6.2 and the rest of the constitutional framework should also be read.",
+        "quiz_ids": []
+      },
+      "legal_status": {
+        "status": "needs_verification",
+        "commencement_date": null,
+        "effective_from": null,
+        "effective_to": null
+      },
+      "version": {
+        "source_version_date": null,
+        "checked_at": null,
+        "amendment_notes": null,
+        "supersedes": null
+      },
+      "review": {
+        "editorial_status": "prototype",
+        "legal_professional_review": false,
+        "reviewer": null,
+        "reviewed_at": null
+      },
+      "provenance": {
+        "source_name": "Irish Statute Book — Constitution of Ireland",
+        "source_type": "official_primary_source",
+        "source_url": "https://www.irishstatutebook.ie/eli/cons/en/html",
+        "retrieved_at": null,
+        "verification_notes": "Verbatim wording and current legal status require direct provision-level verification."
+      }
+    }
+  ]
+}
